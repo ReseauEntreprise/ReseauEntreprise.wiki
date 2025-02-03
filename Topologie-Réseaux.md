@@ -12,7 +12,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![image](https://github.com/user-attachments/assets/524caade-55c2-486a-8ef5-d44774c889c3)
+![image](https://github.com/user-attachments/assets/dc116798-aabf-4e4c-8752-68127445b02d)
 
 ### Description des Équipements
 
@@ -28,9 +28,8 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 |-------------------|-------------|----------------|-------------|
 | FW                | XXX         | 192.190.65.86  | Internet    |
 | FW                | XXX         | 10.1.0.254     | DMZ         |
-| FW                | XXX         | 10.0.0.254     | LAN         |
-| FW-TZ             | XXX         | 10.0.0.253     | LAN         |
-| FW-TZ             | XXX         | 10.0.XX.254    | VLAN        |
+| FW                | XXX         | 10.2.X.254     | LAN         |
+| FW-TZ             | XXX         | 10.2.X.253     | LAN         |
 
 ## Adressage IP et VLANs
 **IP publique** : 193.190.65.86
