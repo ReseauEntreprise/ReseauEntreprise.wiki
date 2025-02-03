@@ -74,7 +74,7 @@ Pour toute question concernant le projet ou l'infrastructure, veuillez contacter
 
 - **HUYBRECHTS Louis** (Coordinateur de Projet) : *l.huybrechts@students.ephec.be*  
 - **VERVAEREN Lucien** (Responsable Communication Intergroupes) : *l.vervaeren@students.ephec.be*
-- **LAROY Alex** (Responsable Communication Intergroupes) : *a.laroy@students.ephec.be
+- **LAROY Alex** (Responsable Communication Intergroupes) : *a.laroy@students.ephec.be*
 
 Les professeurs référents sont :
 
