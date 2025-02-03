@@ -38,16 +38,16 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ### Sous-réseaux
 | Sous-réseau | Masque | Description  | Passerelle |
 |-------------|--------|--------------|------------|
-| 10.0.0.0    |     16 | Distribution | /          |
-| 10.1.0.0    |     16 | DMZ          | /          |
+| 10.0.0.252  |     30 | Distribution | /          |
+| 10.1.0.0    |     24 | DMZ          | 10.1.0.254 |
 | 10.2.0.0    |     16 | LAN          | /          |
-| 10.3.0.0    |     16 | VPN          | /          |    
+| 10.3.0.0    |     24 | VPN          | /          |    
 
 ### VLANs
 | VLAN ID | Nom    | Sous-réseau  | Passerelle    | Descritpion  |
 |---------|--------|--------------|---------------|--------------|
-|      10 | IT     | 10.0.10.0    | 10.0.10.254   | Admins       |
-|      99 | SERVER | 10.0.99.0    | 10.0.99.254   | Trusted Zone |
+|      10 | IT     | 10.2.10.0    | 10.2.10.254   | Admins       |
+|      99 | SERVER | 10.2.99.0    | 10.2.99.254   | Trusted Zone |
 
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
