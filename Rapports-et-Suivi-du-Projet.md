@@ -106,8 +106,8 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 | VERVAEREN Lucien       |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | BIERMEZ Nicolas        |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | ZHENG Weili            |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
-| NEUT Hugo              |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
-| POLLART Julien         |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| NEUT Hugo              |      ✅     |              |       ⚠️      |              |                 |                 |              |              |                 |                 |                     |
+| POLLART Julien         |      ✅     |              |             |              |        ⚠️        |                 |              |              |                 |                 |                     |
 | YANDO Noël             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | NOPPE Hugo             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | DERRUINE Gaspard       |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
@@ -116,10 +116,10 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 | ABRAHAM Louis          |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | LAROY Alex             |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | ADAM Edouard           |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
-| DEVROIE Lilian           |      ⚠️     |              |              |              |                 |                 |              |              |                 |                 |                     |
-| WASIQ Yassa           |    ❌       |              |              |              |                 |                 |              |              |                 |                 |                     |
-| LANNOYE Aurélien           |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
-| MONÉ CANADELL Fabian           |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| DEVROIE Lilian         |      ⚠️     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| WASIQ Yassa            |      ❌      |              |              |              |                 |                 |              |              |                 |                 |                     |
+| LANNOYE Aurélien       |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| MONÉ CANADELL Fabian   |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
 
 ---
 
