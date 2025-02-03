@@ -31,13 +31,13 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 | **Coordinateur de Projet**               | HUYBRECHTS Louis                                                                                     |
 | **Responsable Sécurité**                 | ZHENG Weili, BIERMEZ Nicolas, NEUT Hugo                                                              |
 | **Responsable Mail**                     | POLLART Julien, YANDO Noël                                                                           |
-| **Responsable Services Web**             | NOPPE Hugo, BIERMEZ Nicolas, HUYBRECHTS Louis, DERRUINE Gaspard                                      |
+| **Responsable Services Web**             | NOPPE Hugo, BIERMEZ Nicolas, HUYBRECHTS Louis, DERRUINE Gaspard, Devroie Lilian                                   |
 | **Responsable Infrastructure**           | BIERMEZ Nicolas, DELIME Thibault, JACOBS Alexis, POLLART Julien, YANDO Noël                          |
 | **Responsable Rapports**                 | ABRAHAM Louis, VERVAEREN Lucien, YANDO Noël                                                          |
 | **Responsable du Temps / Tâches**        | YANDO Noël, LAROY Alex                                                                              |
 | **Responsable Communication Intergroupes** | LAROY Alex, VERVAEREN Lucien                                                                        |
 | **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien                                                       |
-| **Not assigned yet**            | Devroie Lilian, WASIQ Yassa, LANNOYE Aurélien, MONÉ CANADELL Fabian                                                       |
+| **Not assigned yet**            |  WASIQ Yassa, LANNOYE Aurélien, MONÉ CANADELL Fabian                                                       |
 
 ---
 
