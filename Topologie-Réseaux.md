@@ -27,7 +27,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | Équipement Source | Port Source | IP source      | Description |
 |-------------------|-------------|----------------|-------------|
 | FW                | XXX         | 192.190.65.86  | Internet    |
-| FW                | XXX         | 10.0.0.239     | DMZ         |
+| FW                | XXX         | 10.1.0.254     | DMZ         |
 | FW                | XXX         | 10.0.0.254     | LAN         |
 | FW-TZ             | XXX         | 10.0.0.253     | LAN         |
 | FW-TZ             | XXX         | 10.0.XX.254    | VLAN        |
@@ -38,10 +38,9 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ### Sous-réseaux
 | Sous-réseau | Masque | Description  | Passerelle |
 |-------------|--------|--------------|------------|
-| 10.0.0.252  |     30 | Distribution | /          |
 | 10.1.0.0    |     24 | DMZ          | 10.1.0.254 |
-| 10.2.0.0    |     16 | LAN          | /          |
-| 10.3.0.0    |     24 | VPN          | /          |    
+| 10.2.0.0    |     16 | LAN          | 10.2.X.254 |
+| 10.3.0.0    |     24 | VPN          | 10.3.0.254 |    
 
 ### VLANs
 | VLAN ID | Nom    | Sous-réseau  | Passerelle    | Descritpion  |
