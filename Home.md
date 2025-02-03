@@ -52,7 +52,7 @@ Nous sommes **18 étudiants** représentant la société B : Bephec Chaque membr
 4. **[Documentation Technique](#)**  
    - Scripts automatisés, gestion des utilisateurs, sauvegardes.
 
-5. **[Rapports et Suivi du Projet](https://github.com/NoppeHugo/R-seauEntreprise/wiki/Rapports-et-Suivi-du-Projet)**  
+5. **[Rapports et Suivi du Projet](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Rapports-et-Suivi-du-Projet)**  
    - Rapports journaliers, time sheets, et collaboration intergroupes.
 
 ---
