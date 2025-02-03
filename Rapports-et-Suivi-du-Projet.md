@@ -74,6 +74,12 @@ Planifier l’infrastructure réseau à déployer en tenant compte des exigences
 1. **Première ébauche de la topologie réseau :**
 
 
+## **4. Rassemblement des informations et Mise à jour du wiki**
+Afin de rassembler les informations et les avancées sur le projets, une esquisse de wiki a été mise en place.
+1. **Création des pages :**
+
+![image](https://github.com/user-attachments/assets/e1e2fb8a-18e5-4d2a-bb21-820882abbe9b)
+
 
 # **Tableau de Présence – Semaine du 03/02 au 07/02/2025**
 
