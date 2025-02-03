@@ -43,7 +43,7 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 
 ## **Structure du Wiki**
 
-1. **[Topologie Réseau](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Architecture-R%C3%A9seau)**  
+1. **[Topologie Réseau](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Topologie-R%C3%A9seaux)**  
    - Description de la topologie réseau, des VLANs et des services.
   
 2. **[Configuration des Services](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Configuration-des-services)**  
