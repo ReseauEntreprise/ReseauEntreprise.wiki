@@ -1,1 +1,31 @@
-init
+# Configuration des Services Réseau
+
+## 1. Introduction
+
+## 2. Configuration du Service [Nom du Service]
+### 2.1. Présentation du Service
+### 2.2. Prérequis pour le Service
+### 2.3. Installation du Service
+### 2.4. Configuration du Service
+### 2.5. Vérification et Dépannage du Service
+
+## 3. Configuration du Service [Nom du Service]
+### 3.1. Présentation du Service
+### 3.2. Prérequis pour le Service
+### 3.3. Installation du Service
+### 3.4. Configuration du Service
+### 3.5. Vérification et Dépannage du Service
+
+## 4. Configuration du Service [Nom du Service]
+### 4.1. Présentation du Service
+### 4.2. Prérequis pour le Service
+### 4.3. Installation du Service
+### 4.4. Configuration du Service
+### 4.5. Vérification et Dépannage du Service
+
+## 5. Sécurité des Services Réseau
+### 5.1. Bonnes Pratiques de Sécurisation
+### 5.2. Configuration des Pare-feux
+### 5.3. Surveillance et Logs des Services
+
+## 6. Conclusion
