@@ -40,7 +40,7 @@ Nous sommes **18 étudiants** représentant la société B : Bephec Chaque membr
 
 ## **Structure du Wiki**
 
-1. **[Architecture Réseau](#)**  
+1. **[Architecture Réseau](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Architecture-R%C3%A9seau)**  
    - Description de la topologie réseau, des VLANs et des services.
   
 2. **[Configuration des Services](#)**  
