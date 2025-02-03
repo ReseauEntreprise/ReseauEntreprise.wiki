@@ -42,10 +42,10 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | 10.3.0.0    |     24 | VPN          | 10.3.0.254 |    
 
 ### VLANs
-| VLAN ID | Nom    | Sous-réseau  | Passerelle    | Descritpion  |
-|---------|--------|--------------|---------------|--------------|
-|      10 | IT     | 10.2.10.0    | 10.2.10.254   | Admins       |
-|      99 | SERVER | 10.2.99.0    | 10.2.99.254   | Trusted Zone |
+| VLAN ID | Nom    | Sous-réseau  | Descritpion  |
+|---------|--------|--------------|--------------|
+|      10 | IT     | 10.2.10.0    | Admins       |
+|      99 | SERVER | 10.2.99.0    | Trusted Zone |
 
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
