@@ -80,6 +80,23 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 
 ![image](https://github.com/user-attachments/assets/e1e2fb8a-18e5-4d2a-bb21-820882abbe9b)
 
+## **4. Réflexion sur l'application Web**
+1. **Technologies choisies**
+* **Frontend :** _React_
+* **Backend :** _ExpressJs_
+# **Rapport de l'après midi – Jour 1 (03/02/2025)**
+
+# **Rapport du Matin – Jour 2 (04/02/2025)**
+# **Rapport de l'après midi – Jour 2 (04/02/2025)**
+
+# **Rapport du Matin – Jour 3 (05/02/2025)**
+# **Rapport de l'après midi – Jour 3 (05/02/2025)**
+
+# **Rapport du Matin – Jour 4 (06/02/2025)**
+# **Rapport de l'après midi – Jour 4 (06/02/2025)**
+
+# **Rapport du Matin – Jour 5 (07/02/2025)**
+# **Rapport de l'après midi – Jour 5 (07/02/2025)**
 
 # **Tableau de Présence – Semaine du 03/02 au 07/02/2025**
 
