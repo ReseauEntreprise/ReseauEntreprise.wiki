@@ -12,7 +12,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![image](https://github.com/user-attachments/assets/f51a6178-c340-4103-80fd-99b62e4714f8)
+![image](https://github.com/user-attachments/assets/198fdee5-ee7d-4afd-818c-e8ed8ac33b18)
 
 ### Description des Équipements
 
@@ -29,8 +29,8 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | FW                | XXX         | 192.190.65.86  | Internet    |
 | FW                | XXX         | 10.0.0.239     | DMZ         |
 | FW                | XXX         | 10.0.0.254     | LAN         |
-| FW-LAN            | XXX         | 10.0.0.253     | LAN         |
-| FW-LAN            | XXX         | 192.168.XX.254 | VLAN        |
+| FW-TZ             | XXX         | 10.0.0.253     | LAN         |
+| FW-TZ             | XXX         | 10.0.XX.254    | VLAN        |
 
 ## Adressage IP et VLANs
 **IP publique** : 193.190.65.86
@@ -40,14 +40,13 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 |-------------|--------|-------------|------------|
 | 10.0.0.238  |     28 | DMZ         | 10.0.0.239 |
 | 10.0.0.252  |     30 | Inter-FW    | 10.0.0.254 |
-| X.X.X.X     |     XX | VPN         |          X |
-| 192.168.0.0 |     16 | LAN         |          X |         
+| X.X.X.X     |     XX | VPN         |          X |       
 
 ### VLANs
 | VLAN ID | Nom    | Sous-réseau  | Passerelle    | Descritpion  |
 |---------|--------|--------------|---------------|--------------|
-|      10 | IT     | 192.168.10.0 | 192.168.10.254| Admins       |
-|      99 | SERVER | 192.168.99.0 | 192.168.99.254| Trusted Zone |
+|      10 | IT     | 10.0.10.0    | 10.0.10.254   | Admins       |
+|      99 | SERVER | 10.0.99.0    | 10.0.99.254   | Trusted Zone |
 
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
