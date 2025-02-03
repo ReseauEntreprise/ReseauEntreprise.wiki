@@ -37,6 +37,7 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 | **Responsable du Temps / Tâches**        | YANDO Noël, LAROY Alex                                                                              |
 | **Responsable Communication Intergroupes** | LAROY Alex, VERVAEREN Lucien                                                                        |
 | **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien                                                       |
+| **Not assigned yet**            | Devroie Lilian, WASIQ Yassa, LANNOYE Aurélien, MONÉ CANADELL Fabian                                                       |
 
 ---
 
