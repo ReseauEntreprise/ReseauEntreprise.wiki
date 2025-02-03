@@ -49,7 +49,7 @@ Nous sommes **18 étudiants** représentant la société B : Bephec Chaque membr
 3. **[Sécurité et Monitoring](#)**  
    - Paramétrage des firewalls, VPN, et outils de surveillance.
 
-4. **[Documentation Technique](#)**  
+4. **[Documentation Technique](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Documentation-Technique)**  
    - Scripts automatisés, gestion des utilisateurs, sauvegardes.
 
 5. **[Rapports et Suivi du Projet](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Rapports-et-Suivi-du-Projet)**  
