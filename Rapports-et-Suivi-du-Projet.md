@@ -118,7 +118,7 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 | ADAM Edouard           |      ✅     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | DEVROIE Lilian         |      ⚠️     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | WASIQ Yassa            |      ❌      |              |              |              |                 |                 |              |              |                 |                 |                     |
-| LANNOYE Aurélien       |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
+| LANNOYE Aurélien       |      ⚠️     |              |              |              |                 |                 |              |              |                 |                 |                     |
 | MONÉ CANADELL Fabian   |      ❌     |              |              |              |                 |                 |              |              |                 |                 |                     |
 
 ---
