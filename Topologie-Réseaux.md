@@ -12,7 +12,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![image](https://github.com/user-attachments/assets/fb5a4cac-51ca-40dd-9576-b293b01c5773)
+![image](https://github.com/user-attachments/assets/848dd49a-43b9-4081-a7a9-0845c231227a)
 
 ### Description des Équipements
 
@@ -33,7 +33,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | SL3 n°2 | XXX | XXX | XXX | XXX |
 
 ## Adressage IP et VLANs
-**IP publique** : 193.190.65.85/29
+**IP publique** : 193.190.65.86
 
 ### Sous-réseaux
 | Sous-réseau | Masque | Plage d'adresses IP | Description |
