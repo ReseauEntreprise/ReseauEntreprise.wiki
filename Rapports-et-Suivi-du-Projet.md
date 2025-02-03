@@ -80,7 +80,7 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 
 ![image](https://github.com/user-attachments/assets/e1e2fb8a-18e5-4d2a-bb21-820882abbe9b)
 
-## **4. Réflexion sur l'application Web**
+## **5. Réflexion sur l'application Web**
 1. **Technologies choisies**
 * **Frontend :** _React_
 * **Backend :** _ExpressJs_
