@@ -36,11 +36,12 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 **IP publique** : 193.190.65.86
 
 ### Sous-réseaux
-| Sous-réseau | Masque | Description | Passerelle |
-|-------------|--------|-------------|------------|
-| 10.0.0.238  |     28 | DMZ         | 10.0.0.239 |
-| 10.0.0.252  |     30 | Inter-FW    | 10.0.0.254 |
-| X.X.X.X     |     XX | VPN         |          X |       
+| Sous-réseau | Masque | Description  | Passerelle |
+|-------------|--------|--------------|------------|
+| 10.0.0.0    |     16 | Distribution | /          |
+| 10.1.0.0    |     16 | DMZ          | /          |
+| 10.2.0.0    |     16 | LAN          | /          |
+| 10.3.0.0    |     16 | VPN          | /          |    
 
 ### VLANs
 | VLAN ID | Nom    | Sous-réseau  | Passerelle    | Descritpion  |
