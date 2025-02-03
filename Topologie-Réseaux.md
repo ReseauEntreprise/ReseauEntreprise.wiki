@@ -12,51 +12,40 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![Schéma de la topologie](lien_vers_image_schéma.png)
-
-*Remarque : Insérez ici un schéma visuel de la topologie du réseau. Cela peut être un diagramme créé avec des outils comme Lucidchart, Draw.io, ou Visio.*
+![image](https://github.com/user-attachments/assets/fb5a4cac-51ca-40dd-9576-b293b01c5773)
 
 ### Description des Équipements
-| Équipement | Rôle | Modèle | Adresse IP | VLAN |
-|------------|------|--------|------------|------|
-| Routeur Principal | Connecte le réseau local à Internet | Cisco XYZ | 192.168.1.1 | N/A |
-| Switch Principal | Interconnexion des équipements du réseau | HP ABC | 192.168.1.2 | VLAN 10 |
-| Serveur DHCP | Attribution des adresses IP | Dell DEF | 192.168.1.10 | VLAN 10 |
-| Serveur DNS | Résolution des noms de domaine | Dell GHI | 192.168.1.11 | VLAN 10 |
-| Pare-feu | Filtrage du trafic réseau | Fortinet JKL | 192.168.1.3 | N/A |
+
+| Quantité | Équipement | 
+|----------|------------|
+| 2 | Switch Layer 2 | 
+| 2 | Switch Layer 3 | 
+| 1 | Routeur | 
+| 4 | Serveurs | 
 
 ### Connexions
 | Équipement Source | Port Source | Équipement Destination | Port Destination | Type de Liaison |
 |-------------------|-------------|------------------------|------------------|-----------------|
-| Routeur Principal | Eth0 | Switch Principal | Port 1 | Fibre Optique |
-| Switch Principal | Port 2 | Serveur DHCP | Eth0 | Cuivre |
-| Switch Principal | Port 3 | Serveur DNS | Eth0 | Cuivre |
-| Switch Principal | Port 4 | Pare-feu | Eth0 | Fibre Optique |
+| Routeur Principal | XXX | XXX | XXX | XXX |
+| SL2 n°1 | XXX | XXX | XXX | XXX |
+| SL2 n°2 | XXX | XXX | XXX | XXX |
+| SL3 n°1 | XXX | XXX | XXX | XXX |
+| SL3 n°2 | XXX | XXX | XXX | XXX |
 
 ## Adressage IP et VLANs
+**IP publique** : 193.190.65.85/29
 
 ### Sous-réseaux
 | Sous-réseau | Masque | Plage d'adresses IP | Description |
 |-------------|--------|---------------------|-------------|
-| 192.168.1.0 | 255.255.255.0 | 192.168.1.1 - 192.168.1.254 | Réseau principal |
-| 192.168.2.0 | 255.255.255.0 | 192.168.2.1 - 192.168.2.254 | Réseau des serveurs |
-| 192.168.3.0 | 255.255.255.0 | 192.168.3.1 - 192.168.3.254 | Réseau des utilisateurs |
 
 ### VLANs
 | VLAN ID | Nom | Description |
 |---------|-----|-------------|
-| 10 | VLAN_Admin | Réseau pour les administrateurs |
-| 20 | VLAN_Utilisateurs | Réseau pour les utilisateurs standards |
-| 30 | VLAN_Serveurs | Réseau pour les serveurs |
-
-## Sécurité
-- **Pare-feu** : Le pare-feu est configuré pour filtrer le trafic entrant et sortant selon les règles de sécurité définies.
-- **Segmentation** : Le réseau est segmenté en VLANs pour limiter la propagation des menaces et améliorer la gestion du trafic.
-- **Authentification** : L'accès au réseau est protégé par une authentification via RADIUS.
 
 ## Conclusion
-Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à [Nom de l'organisation/du projet]. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
+Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
 
 ---
 
-*Dernière mise à jour : [Date]*
+*Dernière mise à jour*
