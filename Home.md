@@ -20,7 +20,9 @@ Ce projet a pour but de simuler la mise en place complète d'une infrastructure 
 
 ## **Notre Équipe**
 
-Nous sommes **18 étudiants** représentant la société B : Bephec Chaque membre joue un rôle spécifique dans la gestion et l'administration de l'infrastructure.
+Nous sommes **18 étudiants** représentant la société B : **BEphec** 
+
+Chaque membre joue un rôle spécifique dans la gestion et l'administration de l'infrastructure.
 
 ### **Répartition des Rôles**
 
