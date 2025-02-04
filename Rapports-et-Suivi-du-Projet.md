@@ -98,7 +98,7 @@ L’après-midi a été consacré à la création d’un premier site statique.
 ## **3. Mise en place de la topologie du réseau**
 - **Un premier schéma de topologie réseau** a été défini, incluant les principaux composants nécessaires au bon fonctionnement de l’infrastructure.
 - **La répartition des équipements et des services** a été discutée, et des ajustements seront apportés en fonction des tests réalisés.
-![Ephec nobackground](https://github.com/user-attachments/assets/a0cfc2d5-c67d-4f71-9fa9-901a807e8957)
+![Sans-titre-2025-02-04-0908](https://github.com/user-attachments/assets/d8240f79-e04e-4178-8870-bce507e85b65)
 
 ## **4. Tentative d’initialisation de PfSense**
 - Une première tentative d’installation et d’initialisation de **PfSense** a été réalisée.
