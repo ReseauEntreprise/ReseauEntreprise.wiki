@@ -122,7 +122,7 @@ L’après-midi a été consacré à la création d’un premier site statique.
 | VERVAEREN Lucien       |      ✅     |       ✅      |              |              |                 |                 |              |              |                 |                 |                     |
 | BIERMEZ Nicolas        |      ✅     |       ✅      |              |              |                 |                 |              |              |                 |                 |                     |
 | ZHENG Weili            |      ✅     |       ✅      |              |              |                 |                 |              |              |                 |                 |                     |
-| NEUT Hugo              |      ✅     |       ✅      |       ⚠️      |              |                 |                 |              |              |                 |                 |                     |
+| NEUT Hugo              |      ✅     |       ✅      |             |              |        ⚠️        |                 |              |              |                 |                 |                     |
 | POLLART Julien         |      ✅     |       ✅      |             |              |        ⚠️        |                 |              |              |                 |                 |                     |
 | YANDO Noël             |      ✅     |       ✅      |              |              |                 |                 |              |              |                 |                 |                     |
 | NOPPE Hugo             |      ✅     |       ✅      |              |              |                 |                 |              |              |                 |                 |                     |
