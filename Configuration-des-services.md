@@ -2,12 +2,28 @@
 
 ## 1. Introduction
 
-## 2. Configuration du Service [Nom du Service]
+## 2. Configuration du Service Frontend 
 ### 2.1. Présentation du Service
+
+Site Frontend du portail en ligne pour toutes les formations 
+
+![imgSite1](https://github.com/user-attachments/assets/b779ac2a-e7c2-4c05-b7cc-871965d7bb98)
+
 ### 2.2. Prérequis pour le Service
+
+Aucun
+
 ### 2.3. Installation du Service
+
+Aucun
+
 ### 2.4. Configuration du Service
+
+Aucun
+
 ### 2.5. Vérification et Dépannage du Service
+
+Aucun
 
 ## 3. Configuration du Service [Nom du Service]
 ### 3.1. Présentation du Service
