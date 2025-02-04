@@ -159,21 +159,21 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 |------------------------|--------------|--------------|--------------|--------------|-----------------|-----------------|--------------|--------------|-----------------|-----------------|---------------------|
 | HUYBRECHTS Louis       |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | VERVAEREN Lucien       |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
-| BIERMEZ Nicolas        |      ✅     |       ✅      |        ✅      |              |                 |                 |              |              |                 |                 |                     |
-| ZHENG Weili            |      ✅     |       ✅      |       ✅        |              |                 |                 |              |              |                 |                 |                     |
-| NEUT Hugo              |      ✅     |       ✅      |      ✅       |              |        ⚠️        |                 |              |              |                 |                 |                     |
-| POLLART Julien         |      ✅     |       ✅      |      ✅       |              |        ⚠️        |                 |              |              |                 |                 |                     |
-| YANDO Noël             |      ✅     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
-| NOPPE Hugo             |      ✅     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
-| DERRUINE Gaspard       |      ✅     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
+| BIERMEZ Nicolas        |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| ZHENG Weili            |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| NEUT Hugo              |      ✅     |       ✅      |       ✅       |              |        ⚠️        |                 |              |              |                 |                 |                     |
+| POLLART Julien         |      ✅     |       ✅      |       ✅       |              |        ⚠️        |                 |              |              |                 |                 |                     |
+| YANDO Noël             |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| NOPPE Hugo             |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| DERRUINE Gaspard       |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | DELIME Thibault        |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
-| JACOBS Alexis          |      ✅     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
+| JACOBS Alexis          |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | ABRAHAM Louis          |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | LAROY Alex             |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | ADAM Edouard           |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
-| DEVROIE Lilian         |      ⚠️     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
-| WASIQ Yassa            |      ⚠️      |      ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
-| LANNOYE Aurélien       |      ⚠️     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
+| DEVROIE Lilian         |      ⚠️     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| WASIQ Yassa            |      ⚠️      |      ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
+| LANNOYE Aurélien       |      ⚠️     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | MONÉ CANADELL Fabian   |      ⚠️     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 
 ---
