@@ -103,6 +103,11 @@ L’après-midi a été consacré à la création d’un premier site statique.
 ## **4. Tentative d’initialisation de PfSense**
 - Une première tentative d’installation et d’initialisation de **PfSense** a été réalisée.
 - Des problèmes techniques ont été rencontrés, nécessitant des corrections et des tests supplémentaires lors des prochaines sessions.
+## **5. Réunion et call Teams**
+Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notre avancée et d’optimiser notre approche pour la suite du projet.
+- Cette réunion nous a aidés à **améliorer notre topologie réseau**, en clarifiant certains choix techniques et en apportant des ajustements nécessaires pour une meilleure organisation.
+- Grâce aux conseils reçus, nous avons pu **fixer nos idées et établir une stratégie claire** pour débuter efficacement **le Jour 2**.
+- Les échanges ont permis d'anticiper certains défis et d’adopter **une approche plus structurée** pour la mise en place des différents éléments du projet.
 
 # **Rapport du Matin – Jour 2 (04/02/2025)**
 # **Rapport de l'après midi – Jour 2 (04/02/2025)**
