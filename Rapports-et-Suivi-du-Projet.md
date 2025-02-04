@@ -172,7 +172,7 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 | LAROY Alex             |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | ADAM Edouard           |      ✅     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 | DEVROIE Lilian         |      ⚠️     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
-| WASIQ Yassa            |      ⚠️      |      ✅      |      ⚠️        |              |                 |                 |              |              |                 |                 |                     |
+| WASIQ Yassa            |      ⚠️      |      ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
 | LANNOYE Aurélien       |      ⚠️     |       ✅      |      ✅        |              |                 |                 |              |              |                 |                 |                     |
 | MONÉ CANADELL Fabian   |      ⚠️     |       ✅      |       ✅       |              |                 |                 |              |              |                 |                 |                     |
 
