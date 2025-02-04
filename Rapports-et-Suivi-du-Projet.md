@@ -85,6 +85,22 @@ Afin de rassembler les informations et les avancées sur le projets, une esquiss
 * **Frontend :** _React_
 * **Backend :** _ExpressJs_
 # **Rapport de l'après midi – Jour 1 (03/02/2025)**
+## **1. Mise en place du site web**
+L’après-midi a été consacré à la création d’un premier site statique.
+- Le site présente **différentes formations**, affichées sous forme de liste.
+- **Un seul utilisateur** est disponible pour le moment.
+- **Un système de suivi de formation a été intégré, mais il reste encore statique et nécessitera des améliorations futures.**
+## **2. Création du logo**
+- Un logo a été conçu à l’aide des outils **Canva** et **Photopea**.
+- Ce logo représente l’identité visuelle de l’entreprise et sera utilisé pour l’ensemble des documents et supports du projet.
+![Ephec nobackground](https://github.com/user-attachments/assets/ed4385ce-c863-4208-a820-8552391c38ae)
+
+## **3. Mise en place de la topologie du réseau**
+- **Un premier schéma de topologie réseau** a été défini, incluant les principaux composants nécessaires au bon fonctionnement de l’infrastructure.
+- **La répartition des équipements et des services** a été discutée, et des ajustements seront apportés en fonction des tests réalisés.
+## **4. Tentative d’initialisation de PfSense**
+- Une première tentative d’installation et d’initialisation de **PfSense** a été réalisée.
+- Des problèmes techniques ont été rencontrés, nécessitant des corrections et des tests supplémentaires lors des prochaines sessions.
 
 # **Rapport du Matin – Jour 2 (04/02/2025)**
 # **Rapport de l'après midi – Jour 2 (04/02/2025)**
