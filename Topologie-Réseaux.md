@@ -12,7 +12,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![image](https://github.com/user-attachments/assets/dc116798-aabf-4e4c-8752-68127445b02d)
+![image](https://github.com/user-attachments/assets/bb146938-8a41-42d8-bdaa-dd3770e6564f)
 
 ### Topologie physique
 ![image](https://github.com/user-attachments/assets/b5729210-cc09-4342-bcbb-9b8190b0e62e)
@@ -31,8 +31,9 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | Équipement Source | Port Source | IP source      | Description |
 |-------------------|-------------|----------------|-------------|
 | FW                | XXX         | 192.190.65.86  | Internet    |
-| FW                | XXX         | 10.1.0.254     | DMZ         |
+| FW                | XXX         | 10.0.0.254     | VPN         |
 | FW                | XXX         | 10.2.X.254     | LAN         |
+| FW-TZ             | XXX         | 10.2.X.253     | LAN         |
 | FW-TZ             | XXX         | 10.2.X.253     | LAN         |
 
 ## Adressage IP et VLANs
@@ -41,15 +42,15 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ### Sous-réseaux
 | Sous-réseau | Masque | Description  | Passerelle |
 |-------------|--------|--------------|------------|
+| 10.0.0.0    |     24 | Distribution | 10.0.0.254 |
 | 10.1.0.0    |     24 | DMZ          | 10.1.0.254 |
 | 10.2.0.0    |     16 | LAN          | 10.2.X.254 |
-| 10.3.0.0    |     24 | VPN          | 10.3.0.254 |    
+| 10.3.0.0    |     24 | Trusted Zone | 10.3.0.254 |    
 
 ### VLANs
 | VLAN ID | Nom    | Sous-réseau  | Descritpion  |
 |---------|--------|--------------|--------------|
 |      10 | IT     | 10.2.10.0    | Admins       |
-|      99 | SERVER | 10.2.99.0    | Trusted Zone |
 
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
