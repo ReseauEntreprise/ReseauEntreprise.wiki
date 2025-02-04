@@ -33,8 +33,9 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | FW                | XXX         | 192.190.65.86  | Internet    |
 | FW                | XXX         | 10.0.0.254     | VPN         |
 | FW                | XXX         | 10.2.X.254     | LAN         |
-| FW-TZ             | XXX         | 10.2.X.253     | LAN         |
-| FW-TZ             | XXX         | 10.2.X.253     | LAN         |
+| SL3               | XXX         | 10.0.0.240     | LAN         |
+| FW-TZ             | XXX         | 10.0.0.253     | LAN         |
+| FW-TZ             | XXX         | 10.3.0.254     | LAN         |
 
 ## Adressage IP et VLANs
 **IP publique** : 193.190.65.86
