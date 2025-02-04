@@ -110,6 +110,38 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 - Les échanges ont permis d'anticiper certains défis et d’adopter **une approche plus structurée** pour la mise en place des différents éléments du projet.
 
 # **Rapport du Matin – Jour 2 (04/02/2025)**
+## **Réunion à 9h30**
+
+### **Ordre du jour :**
+- Prise des présences  
+- **Annonce :** mise en place d’un **VPN** par l’équipe infrastructure.  
+  ➔ Tous les membres doivent suivre la procédure pour obtenir un accès à l’infrastructure via ce VPN.  
+- **Information :** réunion prévue avec le **groupe A** à **14h00**.  
+- **Rappel** sur la **topologie réseau** pour aligner tout le monde.  
+- **Objectif principal de la journée :**  
+  ➔ Garantir la **connectivité** pour l’ensemble des membres.  
+
+---
+
+### **Objectifs de la matinée :**
+- **Équipe infrastructure :**  
+  ➔ Rendre **Proxmox** opérationnel pour permettre l’accès aux serveurs et aux machines virtuelles.  
+  ➔ Configuration des SL3.
+- **Lilian, Gaspard, Édouard :**  
+  ➔ Débuter le **déploiement du serveur web** dès que les accès seront attribués.  
+- **Alexis et Louis :**  
+  ➔ Travailler sur le **déploiement de l’Active Directory**.  
+- **Aurélien et Fabian :**  
+  ➔ Mise en place du **monitoring**.  
+
+---
+
+### **Architecture des machines :**
+- **1 serveur Proxmox** dédié à la **DMZ**  
+- **1 serveur** pour le **pare-feu**  
+- **1 serveur Proxmox** pour l’environnement **trusted**  
+- **1 serveur en cluster** pour la **DMZ**
+
 # **Rapport de l'après midi – Jour 2 (04/02/2025)**
 
 # **Rapport du Matin – Jour 3 (05/02/2025)**
