@@ -69,10 +69,10 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 
 | Composant | Network IP | Rôle |
 |-----------|----|----|
-| SL3 | 10.2.1.254/24 | Gateway VLAN |
+| SL3 | 10.2.10.254/24 (ip) | acces ssh |
 | Core 1 | 10.99.1.252/30 | Primary Core |
 | Core 2 | 10.99.2.252/30 | Secondary Core |
-| PfSense | 193.190.65.86 | Firewall principal |
+| PfSense | 193.190.65.86 ou 172.16.x.x (vpn) | Firewall principal |
 
 
 ## Conclusion
