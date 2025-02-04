@@ -12,11 +12,7 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ## Architecture du Réseau
 
 ### Schéma de la Topologie
-![image](https://github.com/user-attachments/assets/bb146938-8a41-42d8-bdaa-dd3770e6564f)
-
-NEW : 
-
-<img width="1336" alt="image" src="https://github.com/user-attachments/assets/e8e8a96a-b668-4741-8e87-bbc9bc0504ee" />
+![image](https://github.com/user-attachments/assets/c6174d93-8f27-4ab5-b50b-9a004e9f5261)
 
 
 ### Topologie physique
@@ -32,31 +28,52 @@ NEW :
 |        1 | Routeur        | 
 |        4 | Serveurs       | 
 
-### Connexions
-| Équipement Source | Port Source | IP source      | Description |
-|-------------------|-------------|----------------|-------------|
-| FW                | XXX         | 192.190.65.86  | Internet    |
-| FW                | XXX         | 10.0.0.254     | VPN         |
-| FW                | XXX         | 10.2.X.254     | LAN         |
-| SL3               | XXX         | 10.0.0.240     | LAN         |
-| FW-TZ             | XXX         | 10.0.0.253     | LAN         |
-| FW-TZ             | XXX         | 10.3.0.254     | LAN         |
+### Plan d'adressage général
 
-## Adressage IP et VLANs
-**IP publique** : 193.190.65.86
+| Zone | Sous-réseau | Masque | Passerelle | Usage |
+|------|-------------|---------|------------|--------|
+| Internet | 193.190.65.86 | /29 | - | Accès WAN |
+| DMZ | 10.1.0.0 | /24 | 10.1.0.254 | Services exposés |
+| LAN (Trusted) | 10.3.0.0 | /24 | 10.3.0.254 | Serveurs internes |
+| LAN (IT) | 10.2.10.0 | /24 | 10.2.10.254 | Postes IT |
+| LAN (Employés) | 10.2.20.0 | /24 | 10.2.20.254 | Postes employés|
+| VPN | 172.16.x.x| /24 | 172.16.x.254| Accès distant |
+| Core 1 | 10.99.1.252 | /30| xx.xx.x.xx| Point à point entre firewall et réseau interne |
+| Core 2 | 10.99.2.252 | /30 | xx.xx.xx.xx | Point à point entre firewall de la trusted zone et le switch L3 |
 
-### Sous-réseaux
-| Sous-réseau | Masque | Description  | Passerelle |
-|-------------|--------|--------------|------------|
-| 10.0.0.0    |     24 | Distribution | 10.0.0.254 |
-| 10.1.0.0    |     24 | DMZ          | 10.1.0.254 |
-| 10.2.0.0    |     16 | LAN          | 10.2.X.254 |
-| 10.3.0.0    |     24 | Trusted Zone | 10.3.0.254 |    
+### Distribution des services par serveur Proxmox
 
-### VLANs
-| VLAN ID | Nom    | Sous-réseau  | Descritpion  |
-|---------|--------|--------------|--------------|
-|      10 | IT     | 10.2.10.0    | Admins       |
+| Serveur | IP | Services hébergés | Rôle |
+|---------|----|--------------------|------|
+| Proxmox 1 | 10.1.0.1 | DNS (.11), Web (.22), Reverse Proxy (.21), Proxy (.31) | Services exposés DMZ |
+| Proxmox 2 | 10.2.0.1 | Postes de travail IT | Zone utilisateurs |
+| Proxmox 3 | 10.3.0.1 | AD (.11), LibreNAS (.31), DB (.21), Syslog (.51) | Services critiques |
+
+### Configuration Firewall et Routage
+
+| Équipement | Interface | IP | Zone |
+|------------|-----------|----|----|
+| FW | WAN | 193.190.65.86/vpn (172.16.x.x) | Internet |
+| FW | DMZ | 10.1.0.254 | DMZ |
+| FW | LAN | 10.2.x.254 | Réseaux internes |
+| FW-TZ | LAN | 10.3.0.253 | Trusted Zone |
+
+### VLANs configurés
+
+| VLAN ID | Nom | Sous-réseau | Description |
+|---------|-----|-------------|-------------|
+| 10 | IT | 10.2.10.0/24 | Administration et IT |
+| 99 | SERVER | 10.2.99.0/24 | Services critiques |
+
+### Composants réseau Core
+
+| Composant | Network IP | Rôle |
+|-----------|----|----|
+| SL3 | 10.2.1.254/24 | Gateway VLAN |
+| Core 1 | 10.99.1.252/30 | Primary Core |
+| Core 2 | 10.99.2.252/30 | Secondary Core |
+| PfSense | 193.190.65.86 | Firewall principal |
+
 
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
