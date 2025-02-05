@@ -303,7 +303,7 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 
 | **Nom de l'Étudiant**  | **Lundi AM** | **Lundi PM** | **Mardi AM** | **Mardi PM** | **Mercredi AM** | **Mercredi PM** | **Jeudi AM** | **Jeudi PM** | **Vendredi AM** | **Vendredi PM** | **Points Présence** |
 |------------------------|--------------|--------------|--------------|--------------|-----------------|-----------------|--------------|--------------|-----------------|-----------------|---------------------|
-| HUYBRECHTS Louis       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ⚠️        |              |              |                 |                 |                     |
+| HUYBRECHTS Louis       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | VERVAEREN Lucien       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | BIERMEZ Nicolas        |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | ZHENG Weili            |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
