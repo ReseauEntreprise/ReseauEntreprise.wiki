@@ -57,13 +57,11 @@ server {
 
 ```
 
-
+```
 sudo ln -s /etc/nginx/sites-available/react-site /etc/nginx/sites-enabled/
 sudo nginx -t 
 sudo systemctl restart nginx
-
-
-
+```
 
 ## Commandes pour configurer le reverse proxy (http uniquement):
 
