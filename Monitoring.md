@@ -98,6 +98,13 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
    sudo apt upgrade -y
    ```
 ![image](https://github.com/user-attachments/assets/07b5eb0f-d067-405d-98e0-598bc051518f)
+## Zabbix
+Nous avons choisi **Zabbix 7.2** sur **Ubuntu 24.04** avec les composants suivants :
+- **Zabbix Server, Frontend et Agent**
+- **Base de données : MySQL**
+- **Serveur Web : Apache**
+
+## 
 
 
 
