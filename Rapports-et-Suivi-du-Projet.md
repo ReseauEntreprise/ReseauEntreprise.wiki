@@ -164,7 +164,7 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 | NEUT Hugo              |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |                 |              |              |                 |                 |                     |
 | POLLART Julien         |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |                 |              |              |                 |                 |                     |
 | YANDO Noël             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
-| NOPPE Hugo             |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |                 |              |              |                 |                 |                     |
+| NOPPE Hugo             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | DERRUINE Gaspard       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | DELIME Thibault        |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | JACOBS Alexis          |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     | 
