@@ -3,9 +3,8 @@
 **Utilisation d'une Vm isolée pour chaque service web (proxy, reverse proxy, web)**
 
 
-
-
 ## Commandes pour configurer le serveur web (http uniquement): 
+```
 sudo apt update 
 sudo apt install nginx -y 
 
@@ -37,7 +36,7 @@ sudo chmod -R 755 /var/www/react-site-deploy
 
 cd /etc/nginx/sites-available
 nano react-site 
-
+```  
 
 react-site
 ```
