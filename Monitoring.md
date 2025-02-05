@@ -32,7 +32,7 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
    - Saisir le **nom d'utilisateur** et le **mot de passe** fournis.
    - Une fois connecté, vérifier que l’adresse IP est bien attribuée au réseau VPN.
 ![image](https://github.com/user-attachments/assets/00e0020d-fa3f-4ee5-b561-e1b17b12bc90)
-## Installation de Debian et Zabbix
+## Installation de Debian
 ### Installation de Debian
 Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 1. **Télécharger Ubuntu**
@@ -104,7 +104,93 @@ Nous avons choisi **Zabbix 7.2** sur **Ubuntu 24.04** avec les composants suivan
 - **Base de données : MySQL**
 - **Serveur Web : Apache**
 
-## 
+### Installation de MySQL
+1. **Ouvrir une console sur la VM Ubuntu**
+2. **Se connecter à MySQL** :
+   ```bash
+   mysql -u root -p
+   ```
+### Installation d’Apache et PHP
+1. **Installer Apache** :
+   ```bash
+   sudo apt install apache2 -y
+   ```
+2. **Installer PHP et les extensions nécessaires** :
+   ```bash
+   sudo apt install php php-{cgi,common,mbstring,net-socket,gd,xml-util,mysql,bcmath,imap,snmp} -y
+   ```
+### Installer le référentiel Zabbix
+```bash
+wget https://repo.zabbix.com/zabbix/7.2/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_7.2+ubuntu24.04_all.deb
+sudo dpkg -i zabbix-release_latest_7.2+ubuntu24.04_all.deb
+sudo apt update
+```
+### Installer Zabbix Server, Frontend et Agent
+```bash
+sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-agent -y
+```
+### Configurer la base de données MySQL pour Zabbix
+1. **Vérifier que MySQL est opérationnel**
+```bash
+sudo systemctl start mysql
+sudo systemctl enable mysql
+```
+2. **Créer la base de données et l’utilisateur Zabbix**
+```sql
+mysql -uroot -p
+CREATE DATABASE zabbix CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE USER 'zabbix'@'localhost' IDENTIFIED BY 'zabbix';
+GRANT ALL PRIVILEGES ON zabbix.* TO 'zabbix'@'localhost';
+SET GLOBAL log_bin_trust_function_creators = 1;
+QUIT;
+```
+### Importer le schéma initial de la base de données Zabbix
+```bash
+zcat /usr/share/zabbix/sql-scripts/mysql/server.sql.gz | mysql --default-character-set=utf8mb4 -uzabbix -p zabbix
+```
+### Désactiver `log_bin_trust_function_creators` après l'importation
+```sql
+mysql -uroot -p
+SET GLOBAL log_bin_trust_function_creators = 0;
+QUIT;
+```
+### Modifier le fichier de configuration de Zabbix
+1. **Ouvrir le fichier de configuration**
+```bash
+sudo vi /etc/zabbix/zabbix_server.conf
+```
+2. **Ajouter ou modifier la ligne suivante** :
+```ini
+DBPassword=zabbix
+```
+### Démarrer et activer Zabbix
+```bash
+sudo systemctl restart zabbix-server zabbix-agent apache2
+sudo systemctl enable zabbix-server zabbix-agent apache2
+```
+### Accéder à l'interface Web de Zabbix
+1. **Ouvrir un navigateur et entrer l’URL** :
+   ```
+   http://ub24m/zabbix
+   ```
+   (Remplace `ub24m` par le hostname de la VM Ubuntu)
+2. **Configurer la connexion à la base de données** :
+   - **Database type** : MySQL
+   - **Database host** : localhost
+   - **Database port** : 3306
+   - **Database name** : zabbix
+   - **User** : zabbix
+   - **Password** : zabbix
+   - **Server Name** : Monitoring
+3. **Continuer jusqu’à la fin de l’installation (Next → Finish)**
+###  Se connecter à Zabbix
+1. **Ouvrir l’interface de connexion** : `http://ub24m/zabbix`
+2. **Entrer les identifiants** :
+   - **Username** : Admin
+   - **Password** : zabbix
+
+
+
 
 
 
