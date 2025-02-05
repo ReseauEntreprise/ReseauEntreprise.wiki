@@ -8,14 +8,15 @@ Le but de cette documentation est de **mettre en place un système de monitoring
 ### **1.1. Choix de l’outil**
 Nous avons décidé d’utiliser **Zabbix**, qui est une solution open-source permettant de :
 -	Superviser **serveurs, équipements réseau, applications**
--	Supporter **SNMP, agents, logs, base de données**
+-	Supporter **SNMP, agents, logs, base de données**  
 **Alternative considérée** : **LibreNMS**, qui est plus simple pour surveiller du matériel réseau Cisco, mais moins flexible pour les serveurs.
 ## Installation de OpenVPN et connexion
 ### Installation de OpenVPN
 Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devons **installer et configurer OpenVPN** pour établir une connexion sécurisée au réseau
 1.	**Télécharger et installer OpenVPN**
    - Sous Windows : [Télécharger OpenVPN](https://openvpn.net/community-downloads/)
-   - Sous Linux :     ```bash
+   - Sous Linux :     
+    ```bash
      sudo apt update && sudo apt install openvpn -y
      ```
    - Sous macOS :
@@ -28,4 +29,5 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
 3.	**Entrer les identifiants de connexion**
    - Saisir le **nom d'utilisateur** et le **mot de passe** fournis.
    - Une fois connecté, vérifier que l’adresse IP est bien attribuée au réseau VPN.
+![image](https://github.com/user-attachments/assets/00e0020d-fa3f-4ee5-b561-e1b17b12bc90)
 
