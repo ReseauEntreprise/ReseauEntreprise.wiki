@@ -22,7 +22,13 @@ Une fois crée, on lance la machine, on se login, et on installe virtio
 
 ![image6](https://github.com/user-attachments/assets/a71227ce-8f45-4359-8d39-135c8b9957fa)
 
+# configuration générale
 
+IP : 10.3.0.11
+
+Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
+
+# Services
 
 
 
