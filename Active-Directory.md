@@ -6,3 +6,18 @@ Une fois connecté à Proxmox, il faut créer une VM.
 
 ![image](https://github.com/user-attachments/assets/da092bd7-92f0-4ea2-988d-d54603c9002c)
 
+On utilise une ISO Windows et on ajoute aussi une autre ISO pour le driver virtio.
+
+![image](https://github.com/user-attachments/assets/85c9ff90-a60d-4b65-ab83-dc510b5745f3)
+
+configuration système :
+
+![image3](https://github.com/user-attachments/assets/91a80b75-189d-4b3b-a2f1-ea4fc40542e9)
+
+On lui donne 60 GB de stockage pour être sûr de pouvoir contenir Windows :
+
+![image4](https://github.com/user-attachments/assets/c80ac774-ad40-47bb-aad4-8ffda6cd478c)
+
+
+
+
