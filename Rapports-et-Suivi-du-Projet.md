@@ -212,6 +212,86 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 - **Toutes les équipes :**  
   ➔ Avancer sur les déploiements respectifs et préparer un point d’avancement pour la réunion de l’après-midi.
 # **Rapport de l'après midi – Jour 3 (05/02/2025)**
+# **Procès-Verbal de Réunion – Après-midi (05/02/2025)**  
+
+## **Ordre du jour :**  
+- Mise en commun des avancées.  
+- Définition des tâches restantes.  
+- Planification des actions à réaliser ce soir et demain matin.  
+- Objectifs à atteindre d’ici demain midi.  
+
+---
+
+## **Synthèse des avancées et objectifs :**
+
+### **Monitoring :**  
+- **État actuel :** Le serveur de monitoring est **fonctionnel**.  
+- **Objectif pour demain midi :** Avoir une **version présentable** en monitorant **au moins une machine**.  
+- **Documentation :** Mise à jour **à chaque avancement**.  
+- **Prochaine étape :** Poursuivre la recherche sur le **déploiement du service**.
+
+---
+
+### **Web :**  
+- **État actuel :**  
+  - Tout fonctionne sous **HTTP**.  
+  - **Proxy** et **reverse proxy** sont opérationnels.  
+- **Objectif :** Passer l’ensemble en **HTTPS**.  
+  - Problème : Il manque les **ressources records** au niveau du **DNS**.  
+- **Planification :**  
+  - **Aucune intervention ce soir**.  
+  - Implémentation prévue **demain matin**.  
+  - Objectif idéal : Terminer pour **demain midi** (incertitude).  
+- **Documentation :** **Quasi complète**, pas de pression à ce niveau.
+
+---
+
+### **Infrastructure :**  
+- **Avancées :** VPN totalement fonctionnel pour chaque équipe donnant les accès nécessaires aux bons déploiement de leurs services. Accès à internet sur toute l'infra et en VPN, Configuration du SL3 fonctionnel, il a été également implémenté dans l'infrastructure.
+- **Échéance :** À terminer pour **jeudi soir**.  
+- **Tâches restantes :**  
+  - Implémenter les **VLANs** pour la **zone interne**.  
+  - Créer un **DNS admin**.  
+  - Ajuster les **règles du pare-feu**.  
+  - Mettre en place un **bastion**.  
+  - Mettre à jour le **schéma d’infrastructure**.  
+  - **Ajouter un second SL3** à l’infrastructure (prévu pour demain matin).  
+- **Gestionnaire de mots de passe :** Optionnel, sera fait **en dernier si le temps le permet**.  
+- **Documentation :** Pas encore finalisée, mais **pas d’urgence** pour ce soir.
+
+---
+
+### **Active Directory :**  
+- **Objectifs pour ce soir :**  
+  - Finaliser la **liaison avec un serveur NTP externe**.  
+  - Tester **DNS** et **DHCP**.  
+- **Objectifs pour jeudi soir :**  
+  - **File Server**.  
+  - **Antivirus**.  
+  - **GPO**.  
+  - **FSMO**.  
+- **Documentation :** **Quasi inexistante**, rédaction prévue **ce soir**.
+
+---
+
+### **Sécurité :**  
+- **État actuel :** **Aucune documentation** disponible.  
+
+---
+
+## **Actions à venir :**  
+- **Ce soir :**  
+  - Finalisation de l’**Active Directory**.  
+  - Rédaction de la documentation **AD**.  
+- **Demain matin :**  
+  - Passage en **HTTPS** du site web.  
+  - Ajout du **deuxième SL3** à l’infrastructure.  
+- **Demain midi :**  
+  - Présentation d’une **première version fonctionnelle du monitoring**.  
+- **D’ici jeudi soir :**  
+  - Finalisation des tâches liées à **l’infrastructure et l’Active Directory**.  
+
+---
 
 # **Rapport du Matin – Jour 4 (06/02/2025)**
 # **Rapport de l'après midi – Jour 4 (06/02/2025)**
