@@ -44,16 +44,46 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
      ```bash
      sudo apt update && sudo apt upgrade -y
      ```
-### Installation de Zabbix
-Une fois Ubuntu installé, nous pouvons télécharger et installer Zabbix.
-1.	**Télécharger Zabbix**
-   - Aller sur le site officiel : [Téléchargement Zabbix](https://www.zabbix.com/download)
-   - Choisir la version compatible avec Ubuntu
-2. **Installation des paquets Zabbix**
-   - Commandes d’installation :
-     ```bash
-     sudo apt update
-     sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-agent -y
-     ```
+## Connexion à Proxmox et création de la VM Ubuntu Server
+### Connexion à Proxmox
+1. **Ouvrir un navigateur et entrer l'adresse IP de Proxmox** : `https://10.99.2.1`
+2. **Entrer les identifiants** :
+   - **Username**
+   - **Mot de passe**
+### Création d'une VM sous Proxmox
+1. **Importer Ubuntu Server 24.04 LTS** dans Proxmox.
+2. **Créer une nouvelle VM** avec les paramètres suivants :
+   - **Port** : 121
+   - **Taille du disque** : 50 Go
+   - **Stockage** : HDD Thin Pool
+   - **Mémoire RAM** : 4096 Mo (4 Go)
+   - **Bridge réseau** : `vmbr1`
+## Installation de Ubuntu Server 24.04 LTS
+### Étapes de l’installation
+1. **Choisir la langue** et la **langue du clavier**.
+2. **Sélectionner le type de serveur** : `Ubuntu Server` et cocher **"Search for third-party drivers"**.
+3. **Configuration réseau** :
+   - **Masque de sous-réseau** : `10.3.0.0/24`
+   - **Adresse IP** : `10.3.0.31`
+   - **Serveur DNS** : `10.3.0.11`
+   - **Passerelle par défaut** : `10.3.0.254`
+   - **Domaine** : `Bephec.org`
+4. **Ne pas configurer de proxy**.
+5. **Choisir le bon stockage** et valider.
+6. **Définir un nom de serveur, un nom d’utilisateur et un mot de passe**.
+7. **Passer l’étape "Skip for now"**.
+8. **Configuration SSH** :
+   - Cocher **"Install SSH server"**.
+   - Cocher **"Allow password authentication over SSH"**.
+9. **Terminer l'installation et attendre le téléchargement et la configuration**.
+### Connexion à Ubuntu Server
+1. **Ouvrir la console** et entrer les identifiants définis lors de l'installation.
+2. **Mettre à jour le système** :
+   ```bash
+   sudo apt update
+   sudo apt upgrade -y
+   ```
+
+
 
 
