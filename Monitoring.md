@@ -46,7 +46,7 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
      ```
 ## Connexion à Proxmox et création de la VM Ubuntu Server
 ### Connexion à Proxmox
-1. **Ouvrir un navigateur et entrer l'adresse IP de Proxmox** : `https://10.99.2.1`
+1. **Ouvrir un navigateur et entrer l'adresse IP de Proxmox** : `https://10.99.2.254`
 2. **Entrer les identifiants** :
    - **Username**
    - **Mot de passe**
