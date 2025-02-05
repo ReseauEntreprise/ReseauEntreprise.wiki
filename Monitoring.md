@@ -17,9 +17,9 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
 1.	**Télécharger et installer OpenVPN**
    - Sous Windows : [Télécharger OpenVPN](https://openvpn.net/community-downloads/)
    - Sous Linux :     
-```bash
-sudo apt update && sudo apt install openvpn -y
-```
+   ```bash
+   sudo apt update && sudo apt install openvpn -y
+   ```
 
    - Sous macOS :
      ```bash
