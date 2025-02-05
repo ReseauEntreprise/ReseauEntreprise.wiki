@@ -142,8 +142,43 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 - **1 serveur Proxmox** pour l’environnement **trusted**  
 - **1 serveur en cluster** pour la **DMZ**
 
-# **Rapport de l'après midi – Jour 2 (04/02/2025)**
+# **Rapport de l'Après-midi – Jour 2 (04/02/2025)**  
+## **Pas de réunion tenue**
 
+### **Raison :**  
+La réunion initialement prévue n’a pas pu être tenue en raison de nombreux problèmes rencontrés lors du **déploiement de l’infrastructure physique**.
+Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infrastructure et tenir les membres au courant.
+
+---
+
+## **Avancées malgré les difficultés :**
+
+### **Mise en place du VPN :**  
+- **État :** En dépit des problèmes techniques, la mise en place d’un **VPN** a été réalisée avec succès.  
+- **Fonctionnalités :**  
+  ➔ Le VPN propose des **accès différenciés** selon les différentes **équipes** (*teams*).
+
+### **Gestion des accès et des certificats :**  
+- **Distribution :** Les **certificats** nécessaires ont été distribués à chaque membre.  
+- **Action requise :**  
+  ➔ Chaque membre devra configurer correctement son client **OpenVPN** afin d’assurer une connexion **sécurisée** et **fonctionnelle**.
+
+---
+
+## **Actions à venir :**
+- Résolution des **problèmes techniques** sur l’infrastructure physique.
+- **Contrôle et validation** des configurations VPN par chaque équipe.
+
+
+## **Réunion avec la groupe A  à 14h :**
+### Les grandes lignes :
+- Discussion autour des **topologies réseau** respectives des deux entreprises.  
+- Échange sur les méthodes pour établir une **connectivité** entre les deux structures.  
+  ➔ La première idée envisagée serait la mise en place d’un **trust** entre les domaines.  
+- Points en suspens :  
+  ➔ Il reste à définir les **ressources à partager** et les **droits d’accès** à accorder pour chaque entité.
+
+---
 # **Rapport du Matin – Jour 3 (05/02/2025)**
 # **Rapport de l'après midi – Jour 3 (05/02/2025)**
 
@@ -162,7 +197,7 @@ Nous avons eu une réunion sur Teams avec M. Schalkwijk afin de discuter de notr
 | BIERMEZ Nicolas        |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | ZHENG Weili            |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | NEUT Hugo              |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |                 |              |              |                 |                 |                     |
-| POLLART Julien         |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |                 |              |              |                 |                 |                     |
+| POLLART Julien         |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | YANDO Noël             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | NOPPE Hugo             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
 | DERRUINE Gaspard       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |                 |              |              |                 |                 |                     |
