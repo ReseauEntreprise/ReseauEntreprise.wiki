@@ -51,7 +51,7 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 
 2. **Entrer les identifiants** :
    - **Username**
-   - **Mot de passe**
+   - **Mot de passe**  
 ![image](https://github.com/user-attachments/assets/11b56373-82c6-44f3-bc52-120b18948d83)
 
 ### Création d'une VM sous Proxmox
