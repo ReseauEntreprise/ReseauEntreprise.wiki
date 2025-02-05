@@ -61,7 +61,11 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 ## Installation de Ubuntu Server 24.04 LTS
 ### Étapes de l’installation
 1. **Choisir la langue** et la **langue du clavier**.
+![image](https://github.com/user-attachments/assets/1b556f74-cf9c-4b06-a2bd-daa58d34d0a7)
+
 2. **Sélectionner le type de serveur** : `Ubuntu Server` et cocher **"Search for third-party drivers"**.
+![image](https://github.com/user-attachments/assets/ac880512-a9b5-4393-b325-22dc7270f7bd)
+
 3. **Configuration réseau** :
    - **Masque de sous-réseau** : `10.3.0.0/24`
    - **Adresse IP** : `10.3.0.31`
@@ -71,10 +75,16 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 4. **Ne pas configurer de proxy**.
 5. **Choisir le bon stockage** et valider.
 6. **Définir un nom de serveur, un nom d’utilisateur et un mot de passe**.
+![image](https://github.com/user-attachments/assets/9bde6223-6d5a-470d-a4fc-e9ba9d8e5e97)
+
 7. **Passer l’étape "Skip for now"**.
+![image](https://github.com/user-attachments/assets/f7ed1d3e-2b53-413c-9808-7f72ad41b8d1)
+
 8. **Configuration SSH** :
    - Cocher **"Install SSH server"**.
    - Cocher **"Allow password authentication over SSH"**.
+![image](https://github.com/user-attachments/assets/0ad2bbd0-09f3-45c3-ad62-d022d1dc5ccc)
+
 9. **Terminer l'installation et attendre le téléchargement et la configuration**.
 ### Connexion à Ubuntu Server
 1. **Ouvrir la console** et entrer les identifiants définis lors de l'installation.
@@ -83,6 +93,8 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
    sudo apt update
    sudo apt upgrade -y
    ```
+![image](https://github.com/user-attachments/assets/07b5eb0f-d067-405d-98e0-598bc051518f)
+
 
 
 
