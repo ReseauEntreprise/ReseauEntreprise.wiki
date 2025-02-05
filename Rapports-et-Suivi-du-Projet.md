@@ -303,23 +303,23 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 
 | **Nom de l'Étudiant**  | **Lundi AM** | **Lundi PM** | **Mardi AM** | **Mardi PM** | **Mercredi AM** | **Mercredi PM** | **Jeudi AM** | **Jeudi PM** | **Vendredi AM** | **Vendredi PM** | **Points Présence** |
 |------------------------|--------------|--------------|--------------|--------------|-----------------|-----------------|--------------|--------------|-----------------|-----------------|---------------------|
-| HUYBRECHTS Louis       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
+| HUYBRECHTS Louis       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ⚠️        |              |              |                 |                 |                     |
 | VERVAEREN Lucien       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | BIERMEZ Nicolas        |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
-| ZHENG Weili            |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |          ✅      |              |              |                 |                 |                     |
+| ZHENG Weili            |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | NEUT Hugo              |      ✅     |       ✅      |       ✅       |       ✅      |        ⚠️        |        ✅        |              |              |                 |                 |                     |
 | POLLART Julien         |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
-| YANDO Noël             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |         ✅       |              |              |                 |                 |                     |
-| NOPPE Hugo             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |         ✅       |              |              |                 |                 |                     |
-| DERRUINE Gaspard       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |         ✅       |              |              |                 |                 |                     |
+| YANDO Noël             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
+| NOPPE Hugo             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
+| DERRUINE Gaspard       |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | DELIME Thibault        |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ❌        |              |              |                 |                 |                     |
 | JACOBS Alexis          |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     | 
 | ABRAHAM Louis          |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
-| LAROY Alex             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |         ✅       |              |              |                 |                 |                     |
+| LAROY Alex             |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | ADAM Edouard           |      ✅     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | DEVROIE Lilian         |      ⚠️     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
-| WASIQ Yassa            |      ⚠️      |      ✅      |       ✅       |       ✅      |        ✅        |         ✅       |              |              |                 |                 |                     |
-| LANNOYE Aurélien       |      ⚠️     |       ✅      |       ✅       |       ✅      |        ✅        |          ✅      |              |              |                 |                 |                     |
+| WASIQ Yassa            |      ⚠️      |      ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
+| LANNOYE Aurélien       |      ⚠️     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 | MONÉ CANADELL Fabian   |      ⚠️     |       ✅      |       ✅       |       ✅      |        ✅        |        ✅        |              |              |                 |                 |                     |
 
 ---
