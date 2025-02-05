@@ -169,13 +169,12 @@ sudo systemctl restart zabbix-server zabbix-agent apache2
 sudo systemctl enable zabbix-server zabbix-agent apache2
 ```
 ### Accéder à l'interface Web de Zabbix
-![image](https://github.com/user-attachments/assets/210e4800-0897-44ad-ace5-4dceab24f15c)
 
 1. **Ouvrir un navigateur et entrer l’URL** :
    ```
    http://ub24m/zabbix
    ```
-   (Remplace `ub24m` par le hostname de la VM Ubuntu)
+   (Remplace `ub24m` par le hostname de la VM Ubuntu)  
 ![image](https://github.com/user-attachments/assets/8de3198f-77e2-451b-b3b3-5e0f127ae4af)
 
 2. **Configurer la connexion à la base de données** :
