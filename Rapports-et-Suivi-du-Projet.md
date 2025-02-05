@@ -211,9 +211,7 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
   ➔ Résoudre les problèmes de connectivité VPN sur l’environnement trusted.  
 - **Toutes les équipes :**  
   ➔ Avancer sur les déploiements respectifs et préparer un point d’avancement pour la réunion de l’après-midi.
-# **Rapport de l'après midi – Jour 3 (05/02/2025)**
-# **Procès-Verbal de Réunion – Après-midi (05/02/2025)**  
-
+# **Rapport de l'après midi – Jour 3 (05/02/2025)**  
 ## **Ordre du jour :**  
 - Mise en commun des avancées.  
 - Définition des tâches restantes.  
