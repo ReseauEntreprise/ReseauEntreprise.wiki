@@ -30,6 +30,20 @@ Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
 
 # Services
 
+## DHCP
 
+## DNS
+
+## NTP
+
+## File Server
+
+# Rôles FSMO
+
+# GPO
+
+# Sécurité
+
+## Antivirus
 
 
