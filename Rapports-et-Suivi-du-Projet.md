@@ -179,7 +179,38 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
   ➔ Il reste à définir les **ressources à partager** et les **droits d’accès** à accorder pour chaque entité.
 
 ---
-# **Rapport du Matin – Jour 3 (05/02/2025)**
+# **Rapport du Matin – Jour 3 (05/02/2025)** 
+## **Réunion à 10h**
+
+### **Ordre du jour :**  
+- Répartition des tâches pour la journée.  
+- Suivi des problèmes de connectivité rencontrés la veille.  
+- Coordination des équipes sur les déploiements en cours.
+
+---
+
+## **Avancées et Répartition des tâches :**
+
+### **Équipe 1 : Mise en place du site web (DMZ)**  
+- **Tâche :** Déploiement du site web et configuration du **reverse proxy** dans la **DMZ**.  
+- **Objectif :** Héberger une **page web statique** depuis la DMZ.  
+- **Accès :** Le travail est effectué en **remote** grâce à l’accès établi sur la DMZ.
+
+### **Équipe 2 : Déploiement de l'Active Directory (Trusted)**  
+- **Tâche :** Déploiement de l’**Active Directory** via une **connexion physique** depuis le **switch L3** sur **Proxmox**.  
+- **Problème :** Impossibilité de déployer l'AD via la **connexion VPN** sur l’environnement **trusted** en raison de problèmes de connectivité.  
+- **Suivi :** L’équipe **infrastructure** est en cours d’investigation pour identifier et résoudre le problème de connectivité.
+
+### **Équipe 3 : Mise en place du système de Syslog et Monitoring**  
+- **Tâche :** Recherche d’informations et rédaction d’un **rapport** sur le déploiement d’un système de **Syslog** et de **monitoring**.
+
+---
+
+## **Actions à venir :**
+- **Équipe infrastructure :**  
+  ➔ Résoudre les problèmes de connectivité VPN sur l’environnement trusted.  
+- **Toutes les équipes :**  
+  ➔ Avancer sur les déploiements respectifs et préparer un point d’avancement pour la réunion de l’après-midi.
 # **Rapport de l'après midi – Jour 3 (05/02/2025)**
 
 # **Rapport du Matin – Jour 4 (06/02/2025)**
