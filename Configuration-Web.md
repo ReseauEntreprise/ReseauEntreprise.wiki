@@ -1,8 +1,152 @@
-# Config du serveur web 
+# Commandes de config des services web
 
-# Config du Proxy
+**Utilisation d'une Vm isolée pour chaque service web (proxy, reverse proxy, web)**
 
-# Config du Reverse Proxy
+
+
+
+## Commandes pour configurer le serveur web (http uniquement): 
+sudo apt update 
+sudo apt install nginx -y 
+
+systemctl start nginx 
+curl http://localhost
+
+sudo apt install git
+git --version 
+
+
+cd /var/www
+sudo git clone https://github.com/ReseauEntreprise/ReseauEntreprise
+
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash- 
+sudo apt install -y nodejs
+node -v 
+npm -v 
+
+cd ./ReseauEntreprise/Bephec 
+npm install 
+npm run build
+
+
+sudo mkdir -p /var/www/react-site-deploy
+sudo cp -r dist/* /var/ww/react-site-deploy
+
+sudo chown -R www-data:www-data /var/www/react-site-deploy
+sudo chmod -R 755 /var/www/react-site-deploy
+
+cd /etc/nginx/sites-available
+nano react-site 
+
+
+react-site
+```
+server {
+	listen 80; 
+	server_name bephec.org www.bephec.org;
+
+	root /var/www/react-site-deploy;
+	index index.html;
+	
+	location / {
+	try_files $uri /index.html
+	}
+
+
+	error_page 404 /index.html
+}
+
+```
+
+
+sudo ln -s /etc/nginx/sites-available/react-site /etc/nginx/sites-enabled/
+sudo nginx -t 
+sudo systemctl restart nginx
+
+
+
+
+## Commandes pour configurer le reverse proxy (http uniquement):
+
+sudo apt update  
+sudo apt install nginx -y
+
+
+sudo nano /etc/nginx/sites-available/monreverseproxy
+
+```
+
+server {
+    listen 80;
+    server_name bephec.org www.bephec.org;
+
+    location / {
+        proxy_pass http://10.1.0.22;  # Redirige vers le serveur web
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+
+
+
+
+sudo ln -s /etc/nginx/sites-available/monreverseproxy /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl restart nginx
+
+
+
+## Commandes pour configurer le proxy :
+
+
+sudo apt update && sudo apt install squid -y
+
+sudo nano /etc/squid/squid.conf
+
+```
+
+acl localnet src 10.1.0.0/24
+acl localnet src 0.0.0.1-0.255.255.255 # RFC 1122 "this" network (LAN)
+acl localnet src 10.0.0.0/8 # RFC 1918 local private network (LAN)
+acl localnet src 100.64.0.0/10 # RFC 6598 shared address space (CGN)
+acl localnet src 169.254.0.0/16 # RFC 3927 link-local (directly plugged) machines
+acl localnet src 172.16.0.0/12 # RFC 1918 local private network (LAN)
+acl localnet src 192.168.0.0/16 # RFC 1918 local private network (LAN)
+acl localnet src fc00::/7 # RFC 4193 local private network range
+acl localnet src fe80::/10 # RFC 4291 link-local (directly plugged) machines
+
+acl SSL_ports port 443
+acl Safe_ports port 80 # http
+acl Safe_ports port 21 # ftp
+acl Safe_ports port 443 # https
+acl Safe_ports port 70 # gopher
+acl Safe_ports port 210 # wais
+acl Safe_ports port 1025-65535 # unregistered ports
+acl Safe_ports port 280 # http-mgmt
+acl Safe_ports port 488 # gss-http
+acl Safe_ports port 591 # filemaker
+acl Safe_ports port 777 # multiling http
+
+acl allowed_ips src 10.1.0.0/24
+http_access allow allowed_ips
+acl site_web dstdomain bpehc.org
+http_access allow localnet site_web
+http_access deny all
+
+cache_dir ufs /var/spool/squid 100 16 256
+maximum_object_size 20 MB
+access_log /var/log/squid/access/log squid
+
+http_port 3128
+
+```
+
+
+
+
 
 
 ## 1. Configuration du Service Web
