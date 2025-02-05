@@ -18,6 +18,12 @@ On lui donne 60 GB de stockage pour être sûr de pouvoir contenir Windows :
 
 ![image4](https://github.com/user-attachments/assets/c80ac774-ad40-47bb-aad4-8ffda6cd478c)
 
+Une fois crée, on lance la machine, on se login, et on installe virtio
+
+![image6](https://github.com/user-attachments/assets/a71227ce-8f45-4359-8d39-135c8b9957fa)
+
+
+
 
 
 
