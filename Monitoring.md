@@ -9,6 +9,7 @@ Le but de cette documentation est de **mettre en place un système de monitoring
 Nous avons décidé d’utiliser **Zabbix**, qui est une solution open-source permettant de :
 -	Superviser **serveurs, équipements réseau, applications**
 -	Supporter **SNMP, agents, logs, base de données**  
+
 **Alternative considérée** : **LibreNMS**, qui est plus simple pour surveiller du matériel réseau Cisco, mais moins flexible pour les serveurs.
 ## Installation de OpenVPN et connexion
 ### Installation de OpenVPN
