@@ -96,124 +96,123 @@ Nous choisissons l'option **"Graphic Install"** pour effectuer l'installation vi
 
 3. Nous sélectionnons la disposition du clavier.
 
-![image](https://github.com/user-attachments/assets/624e88c5-3025-4ffe-bb90-6cc0ace5a339)
+![image](https://github.com/user-attachments/assets/a5c9a9c6-c0c8-4ea1-bfc5-5783d9243c6e)
 
 ### 4. Configuration du Réseau
 1. Nous appuyons sur **"Continuer"** pour débuter la configuration du réseau.
 
-![image](https://github.com/user-attachments/assets/d25d0dbd-749a-4171-87cd-652ea66a297b)
+![image](https://github.com/user-attachments/assets/1a2ab530-a401-4cdb-a12a-40ede47a098b)
 
 2. Nous sélectionnons **"Configurer vous-même le réseau"**.
 
-![image](https://github.com/user-attachments/assets/c4d1a455-8fb4-40c8-b3a2-b7986f299078)
+![image](https://github.com/user-attachments/assets/47392ae9-956a-4de6-93f2-277e81b258a4)
 
 3. Nous entrons l’adresse IP de la machine virtuelle ainsi que son masque de sous-réseau.
 
-![image](https://github.com/user-attachments/assets/9260e398-d7f0-41c4-95de-9e790af7f032)
+PHOTO
 
 4. Nous indiquons l’adresse IP de la passerelle par défaut.
 
-   ![image](Capture d'écran 2024-10-24 144248)
+PHOTO
 
 5. Nous saisissons l’adresse IP du serveur de noms.
 
-   ![image](Capture d'écran 2024-10-24 144307)
+![image](https://github.com/user-attachments/assets/eb0ba600-9375-460d-96ff-e79e00ca5090)
 
 6. Nous définissons le **nom de la machine virtuelle**.
 
-   ![image](Capture d'écran 2024-10-24 144429)
+![image](https://github.com/user-attachments/assets/5617158c-4009-43b4-a2e6-6fcf88a60e1b)
 
 7. Nous renseignons le **nom de domaine**.
 
-   ![image](Capture d'écran 2024-10-24 144448)
+![image](https://github.com/user-attachments/assets/ef3f0202-e270-4083-baf5-2bf7674b6d24)
 
 ### 5. Création des Utilisateurs et des Mots de Passe
 1. Nous définissons un **mot de passe** pour l’utilisateur `root`, puis nous le confirmons.
 
-   ![image](Capture d'écran 2024-10-24 144513)
+![image](https://github.com/user-attachments/assets/3fa60ae5-93e5-4762-8fd8-57516b106d69)
 
 2. Nous saisissons le **nom du nouvel utilisateur**.
 
-   ![image](Capture d'écran 2024-10-24 144526)
+![image](https://github.com/user-attachments/assets/53769a84-5680-4d40-836e-8a58c621d7b7)
 
 3. Nous choisissons l’**identifiant de connexion** du nouvel utilisateur.
 
-   ![image](Capture d'écran 2024-10-24 144540)
+![image](https://github.com/user-attachments/assets/fe76a888-e6a2-4241-8113-e813e2273d1d)
 
 4. Nous définissons et confirmons le **mot de passe du nouvel utilisateur**.
 
-   ![image](Capture d'écran 2024-10-24 144558)
+![image](https://github.com/user-attachments/assets/68c32f8c-dfa7-4f24-ae00-73f6db0e6c5b)
 
 ### 6. Partitionnement des Disques
 1. Nous sélectionnons **"Assisté - utiliser un disque entier"**.
 
-   ![image](Capture d'écran 2024-10-24 144644)
+![image](https://github.com/user-attachments/assets/61fecd87-ceb7-4522-9c0c-756718f9d199)
 
 2. Nous choisissons le disque à partitionner.
 
-   ![image](Capture d'écran 2024-10-24 144655)
+![image](https://github.com/user-attachments/assets/fe2b6208-e113-4dca-8446-39f13943ca43)
 
 3. Nous sélectionnons **"Tout dans une seule partition"**.
 
-   ![image](Capture d'écran 2024-10-24 144705)
+![image](https://github.com/user-attachments/assets/ad9d1297-0324-40b2-9fa7-33d1bee0964f)
 
 4. Nous validons avec **"Terminer le partitionnement et appliquer les changements"**.
 
-   ![image](Capture d'écran 2024-10-24 144715)
+![image](https://github.com/user-attachments/assets/e28158f8-c094-4ac0-8026-0ceaecc6e7f1)
 
 5. Nous confirmons les modifications avec **"Oui"**.
 
-   ![image](Capture d'écran 2024-10-24 144733)
+![image](https://github.com/user-attachments/assets/42525454-a6cc-4801-b41b-c239df2caeaa)
 
 ### 7. Configuration de l’Outil de Gestion des Paquets
 1. Nous sélectionnons **"Non"** lorsqu'on nous demande d’utiliser un autre support.
 
-   ![image](Capture d'écran 2024-10-24 145038)
+![image](https://github.com/user-attachments/assets/479b6233-1f2a-4697-8819-53500d459c6a)
 
 2. Nous choisissons le **pays du miroir de l’archive Debian**.
 
-   ![image](Capture d'écran 2024-10-24 145321)
+![image](https://github.com/user-attachments/assets/34de4c76-6452-4fe6-b788-b2324caf58c9)
 
 3. Nous sélectionnons le **miroir de l’archive Debian**.
 
-   ![image](Capture d'écran 2024-10-24 145330)
+![image](https://github.com/user-attachments/assets/cb560c5f-0a1e-401d-bda4-20d02e82f23b)
 
 4. Nous laissons le champ **mandataire HTTP** vide et appuyons sur **"Continuer"**.
 
-   ![image](Capture d'écran 2024-10-24 145344)
+![image](https://github.com/user-attachments/assets/defb4d01-3e73-4763-8218-fc54f16d4dd7)
 
 5. Une erreur peut survenir. Pour la corriger, nous sélectionnons **"Revenir en arrière"**.
 
-   ![image](Capture d'écran 2024-10-24 145558)
+![image](https://github.com/user-attachments/assets/f56ca6f8-5f00-4de0-b92b-191243ba2eaa)
 
 6. Nous validons avec **"Oui"** pour résoudre le problème.
 
-   ![image](Capture d'écran 2024-10-24 145609)
+![image](https://github.com/user-attachments/assets/065f5c8c-306f-4589-8d57-9d81b618c881)
 
 ### 8. Configuration du Popularity-Contest
 Nous sélectionnons **"Non"** pour ne pas participer au sondage des paquets utilisés.
 
-![image](Capture d'écran 2024-10-24 145920)
+![image](https://github.com/user-attachments/assets/995afc45-5723-4b7b-b3e1-f3d51238eb51)
 
 ### 9. Sélection des Logiciels
 Nous sélectionnons **"Utilitaires usuels du système"** pour installer les outils de base.
 
-![image](Capture d'écran 2024-10-24 145935)
+![image](https://github.com/user-attachments/assets/8912d09b-fa4f-4b18-8eca-636ce6771c43)
 
 ### 10. Installation du Programme de Démarrage GRUB
 1. Nous sélectionnons **"Oui"** pour installer le chargeur d’amorçage **GRUB**.
 
-   ![image](Capture d'écran 2024-10-24 150026)
+![image](https://github.com/user-attachments/assets/aebe7f6e-5464-47b2-ad35-c8b43a7736e3)
 
 2. Nous choisissons le périphérique `/dev/sda` comme destination pour **GRUB**.
 
-   ![image](Capture d'écran 2024-10-24 150037)
+![image](https://github.com/user-attachments/assets/bda7497f-04c4-4606-9a63-eb0a7d21abd5)
 
 ### 11. Finalisation de l'Installation
 Nous appuyons sur **"Continuer"** pour finaliser l'installation du système d’exploitation.
 
-![image](Capture d'écran 2024-10-24 150100)
-
+![image](https://github.com/user-attachments/assets/0b048fc5-8414-4005-87fb-2c3ef370d5f0)
 
 
 
