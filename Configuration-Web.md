@@ -71,7 +71,152 @@ Après avoir configuré tous les paramètres :
 1. Nous vérifions les informations récapitulatives affichées.
 2. Si tout est correct, nous cliquons sur le bouton **"Finish"** pour finaliser la création de la machine virtuelle.
 
-###xxxxxxxxxxxxxxx
+### Procédure pour installer le système d'exploitation sur une VM
+
+Voici la procédure qui détaille étape par étape la procédure pour installer **une machine virtuelle Debian** via une interface graphique.
+
+### 1. Démarrage de la Machine Virtuelle
+Pour commencer, nous cliquons sur le bouton **"Start Now"** afin de lancer la machine virtuelle.
+
+![image](https://github.com/user-attachments/assets/ad52bc2c-b6ae-49f4-9849-a42717ebb722)
+
+### 2. Installation via l'Interface Graphique
+Nous choisissons l'option **"Graphic Install"** pour effectuer l'installation via l'interface graphique.
+
+![image](Capture d'écran 2024-10-24 143844)
+
+### 3. Configuration du Langage et du Clavier
+1. Nous sélectionnons la langue souhaitée.
+
+   ![image](Capture d'écran 2024-10-24 143951)
+
+2. Nous choisissons le pays pour définir le fuseau horaire.
+
+   ![image](Capture d'écran 2024-10-24 144006)
+
+3. Nous sélectionnons la disposition du clavier.
+
+   ![image](Capture d'écran 2024-10-24 144018)
+
+### 4. Configuration du Réseau
+1. Nous appuyons sur **"Continuer"** pour débuter la configuration du réseau.
+
+   ![image](Capture d'écran 2024-10-24 144121)
+
+2. Nous sélectionnons **"Configurer vous-même le réseau"**.
+
+   ![image](Capture d'écran 2024-10-24 144134)
+
+3. Nous entrons l’adresse IP de la machine virtuelle ainsi que son masque de sous-réseau.
+
+   ![image](Capture d'écran 2024-10-24 144221)
+
+4. Nous indiquons l’adresse IP de la passerelle par défaut.
+
+   ![image](Capture d'écran 2024-10-24 144248)
+
+5. Nous saisissons l’adresse IP du serveur de noms.
+
+   ![image](Capture d'écran 2024-10-24 144307)
+
+6. Nous définissons le **nom de la machine virtuelle**.
+
+   ![image](Capture d'écran 2024-10-24 144429)
+
+7. Nous renseignons le **nom de domaine**.
+
+   ![image](Capture d'écran 2024-10-24 144448)
+
+### 5. Création des Utilisateurs et des Mots de Passe
+1. Nous définissons un **mot de passe** pour l’utilisateur `root`, puis nous le confirmons.
+
+   ![image](Capture d'écran 2024-10-24 144513)
+
+2. Nous saisissons le **nom du nouvel utilisateur**.
+
+   ![image](Capture d'écran 2024-10-24 144526)
+
+3. Nous choisissons l’**identifiant de connexion** du nouvel utilisateur.
+
+   ![image](Capture d'écran 2024-10-24 144540)
+
+4. Nous définissons et confirmons le **mot de passe du nouvel utilisateur**.
+
+   ![image](Capture d'écran 2024-10-24 144558)
+
+### 6. Partitionnement des Disques
+1. Nous sélectionnons **"Assisté - utiliser un disque entier"**.
+
+   ![image](Capture d'écran 2024-10-24 144644)
+
+2. Nous choisissons le disque à partitionner.
+
+   ![image](Capture d'écran 2024-10-24 144655)
+
+3. Nous sélectionnons **"Tout dans une seule partition"**.
+
+   ![image](Capture d'écran 2024-10-24 144705)
+
+4. Nous validons avec **"Terminer le partitionnement et appliquer les changements"**.
+
+   ![image](Capture d'écran 2024-10-24 144715)
+
+5. Nous confirmons les modifications avec **"Oui"**.
+
+   ![image](Capture d'écran 2024-10-24 144733)
+
+### 7. Configuration de l’Outil de Gestion des Paquets
+1. Nous sélectionnons **"Non"** lorsqu'on nous demande d’utiliser un autre support.
+
+   ![image](Capture d'écran 2024-10-24 145038)
+
+2. Nous choisissons le **pays du miroir de l’archive Debian**.
+
+   ![image](Capture d'écran 2024-10-24 145321)
+
+3. Nous sélectionnons le **miroir de l’archive Debian**.
+
+   ![image](Capture d'écran 2024-10-24 145330)
+
+4. Nous laissons le champ **mandataire HTTP** vide et appuyons sur **"Continuer"**.
+
+   ![image](Capture d'écran 2024-10-24 145344)
+
+5. Une erreur peut survenir. Pour la corriger, nous sélectionnons **"Revenir en arrière"**.
+
+   ![image](Capture d'écran 2024-10-24 145558)
+
+6. Nous validons avec **"Oui"** pour résoudre le problème.
+
+   ![image](Capture d'écran 2024-10-24 145609)
+
+### 8. Configuration du Popularity-Contest
+Nous sélectionnons **"Non"** pour ne pas participer au sondage des paquets utilisés.
+
+![image](Capture d'écran 2024-10-24 145920)
+
+### 9. Sélection des Logiciels
+Nous sélectionnons **"Utilitaires usuels du système"** pour installer les outils de base.
+
+![image](Capture d'écran 2024-10-24 145935)
+
+### 10. Installation du Programme de Démarrage GRUB
+1. Nous sélectionnons **"Oui"** pour installer le chargeur d’amorçage **GRUB**.
+
+   ![image](Capture d'écran 2024-10-24 150026)
+
+2. Nous choisissons le périphérique `/dev/sda` comme destination pour **GRUB**.
+
+   ![image](Capture d'écran 2024-10-24 150037)
+
+### 11. Finalisation de l'Installation
+Nous appuyons sur **"Continuer"** pour finaliser l'installation du système d’exploitation.
+
+![image](Capture d'écran 2024-10-24 150100)
+
+
+
+
 
 On commence par configurer la vm et configurer le services réseau de celle-ci avec son adresse ip
 
