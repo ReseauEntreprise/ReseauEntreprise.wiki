@@ -83,33 +83,33 @@ Pour commencer, nous cliquons sur le bouton **"Start Now"** afin de lancer la ma
 ### 2. Installation via l'Interface Graphique
 Nous choisissons l'option **"Graphic Install"** pour effectuer l'installation via l'interface graphique.
 
-![image](Capture d'écran 2024-10-24 143844)
+![image](https://github.com/user-attachments/assets/e011fc70-a8c9-413a-99ad-ee3246fd5114)
 
 ### 3. Configuration du Langage et du Clavier
 1. Nous sélectionnons la langue souhaitée.
 
-   ![image](Capture d'écran 2024-10-24 143951)
+![image](https://github.com/user-attachments/assets/0d13c08a-4130-4bae-8ada-49976096b935)
 
 2. Nous choisissons le pays pour définir le fuseau horaire.
 
-   ![image](Capture d'écran 2024-10-24 144006)
+![image](https://github.com/user-attachments/assets/64c36195-4658-4e06-a0b7-18d4131c2d2e)
 
 3. Nous sélectionnons la disposition du clavier.
 
-   ![image](Capture d'écran 2024-10-24 144018)
+![image](https://github.com/user-attachments/assets/624e88c5-3025-4ffe-bb90-6cc0ace5a339)
 
 ### 4. Configuration du Réseau
 1. Nous appuyons sur **"Continuer"** pour débuter la configuration du réseau.
 
-   ![image](Capture d'écran 2024-10-24 144121)
+![image](https://github.com/user-attachments/assets/d25d0dbd-749a-4171-87cd-652ea66a297b)
 
 2. Nous sélectionnons **"Configurer vous-même le réseau"**.
 
-   ![image](Capture d'écran 2024-10-24 144134)
+![image](https://github.com/user-attachments/assets/c4d1a455-8fb4-40c8-b3a2-b7986f299078)
 
 3. Nous entrons l’adresse IP de la machine virtuelle ainsi que son masque de sous-réseau.
 
-   ![image](Capture d'écran 2024-10-24 144221)
+![image](https://github.com/user-attachments/assets/9260e398-d7f0-41c4-95de-9e790af7f032)
 
 4. Nous indiquons l’adresse IP de la passerelle par défaut.
 
