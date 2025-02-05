@@ -32,4 +32,28 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
    - Saisir le **nom d'utilisateur** et le **mot de passe** fournis.
    - Une fois connecté, vérifier que l’adresse IP est bien attribuée au réseau VPN.
 ![image](https://github.com/user-attachments/assets/00e0020d-fa3f-4ee5-b561-e1b17b12bc90)
+## Installation de Debian et Zabbix
+### Installation de Debian
+Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
+1. **Télécharger Ubuntu**
+- [Téléchargement officiel de Ubuntu](https://ubuntu.com/download)
+- Choisir une version stable adaptée (ex : Ubuntu 22.04 LTS)
+2. **Installer Ubuntu sur une VM**
+- Configuration basique : choisir les paquets essentiels
+- Mise à jour des paquets :
+     ```bash
+     sudo apt update && sudo apt upgrade -y
+     ```
+### Installation de Zabbix
+Une fois Ubuntu installé, nous pouvons télécharger et installer Zabbix.
+1.	**Télécharger Zabbix**
+   - Aller sur le site officiel : [Téléchargement Zabbix](https://www.zabbix.com/download)
+   - Choisir la version compatible avec Ubuntu
+2. **Installation des paquets Zabbix**
+   - Commandes d’installation :
+     ```bash
+     sudo apt update
+     sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-agent -y
+     ```
+
 
