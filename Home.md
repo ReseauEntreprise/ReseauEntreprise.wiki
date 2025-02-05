@@ -39,6 +39,13 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 | **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien, MONÉ CANADELL Fabian, LANNOYE Aurélien                |
 | **Not assigned yet**            |  WASIQ Yassa,                                                                                                 |
 
+### Organisation du groupe
+Chaque jour, 2 réunions sont organisées pour mettre en commun ce qui a été fait et répartir les tâches : une chaque matin à 9h30 et une chaque fin de journée à 16h. Les présences sont obligatoires à chaque réunion et entre celles-ci sauf justification valide.  
+  
+Le temps de pause de midi est défini entre 12h et 14h. Chacun peut s'y absenter jusqu'à 1h.
+
+Chaque jour, une réunion inter-groupes est organisée avec les coordinateurs, les responsable communication intergroupes et les membres pertinents en fonction du sujet de la réunion. Elles ont pour objectif d'organiser la mise en liaison entre les 2 infrastructures ainsi que la mise en commun d'aides et d'astuces afin de maximiser la coopération.
+
 ---
 
 ## **Structure du Wiki**
