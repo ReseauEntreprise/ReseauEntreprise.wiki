@@ -169,7 +169,7 @@ Nous renseignons ensuite les informations suivantes pour la machine virtuelle :
 - **VM ID** : 123 (identifiant unique de la VM)
 - **Name** : web (nom de la machine virtuelle)
 
-
+![image](https://github.com/user-attachments/assets/a9f8c442-99db-4e54-900d-4f1337ff4116)
 
 ### Système d'Exploitation (OS)
 Dans la section **"OS"** :
@@ -177,14 +177,14 @@ Dans la section **"OS"** :
 1. Nous sélectionnons **local** comme espace de stockage pour le champ **"Storage"**.
 2. Nous choisissons l'image ISO nommée **"debian"**.
 
-
+![image](https://github.com/user-attachments/assets/86c9321e-893c-4b77-8c4b-026ae6b21b98)
 
 ### Système
 Dans la section **"System"** :
 
 Nous laissons les paramètres par défaut.
 
-
+![image](https://github.com/user-attachments/assets/b7a56c23-dc84-4026-93d1-827646963c51)
 
 ### Disques
 Dans l'onglet **"Disks"** :
@@ -193,28 +193,28 @@ Dans l'onglet **"Disks"** :
 2. Nous choisissons **hdd-thin-pool** pour le stockage.
 3. Les autres paramètres sont laissés par défaut.
 
-
+![image](https://github.com/user-attachments/assets/5e9ec269-6eed-4774-bff8-423b7ab12c43)
 
 ### Processeur (CPU)
 Dans la section **"CPU"** :
 
 1. Nous conservons les paramètres par défaut proposés.
 
-
+![image](https://github.com/user-attachments/assets/50c3817d-3f04-4b69-8f15-72f28cafef1a)
 
 ### Mémoire
 Dans l'onglet **"Memory"** :
 
 1. Nous attribuons **4 GiB** de RAM à la machine virtuelle.
 
-
+![image](https://github.com/user-attachments/assets/3a8b67d1-1634-43d8-b395-5ec5e16ddd1e)
 
 ### Réseau
 Dans la section **"Network"** :
 
 Nous sélectionnons le **Bridge Vmbr0**.
 
-
+![image](https://github.com/user-attachments/assets/38117a5a-593e-40c3-af68-f2d79c3c09f1)
 
 ### Finalisation
 Après avoir configuré tous les paramètres :
@@ -366,7 +366,7 @@ Nous appuyons sur **"Continuer"** pour finaliser l'installation du système d’
 ![image](https://github.com/user-attachments/assets/0b048fc5-8414-4005-87fb-2c3ef370d5f0)
 
 
-
+A supprimer ce qu'il y a en dessous:
 
 On commence par configurer la vm et configurer le services réseau de celle-ci avec son adresse ip
 
