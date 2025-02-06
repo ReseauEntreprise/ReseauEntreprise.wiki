@@ -86,7 +86,11 @@ Policies :
 
 ## groupe IT
 
+Policies :
+
 ## groupe Utilisateur
+
+Policies :
 
 * On demande une complexité minimum pour les mots de passe
 
