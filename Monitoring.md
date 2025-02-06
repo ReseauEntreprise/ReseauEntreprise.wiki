@@ -37,8 +37,6 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
 Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 1. **Télécharger Ubuntu**
 - [Téléchargement officiel de Ubuntu](https://ubuntu.com/download)  
-![Capture_decran_2025-02-05_144133](https://github.com/user-attachments/assets/c0e61c2e-4b4b-406f-aadf-e55008bbd302)  
-![Capture_decran_2025-02-05_144246](https://github.com/user-attachments/assets/5cb1aa59-f301-493e-8528-4ca82f022f34)
 
 - Choisir une version stable adaptée (ex : Ubuntu 24.04 LTS)
 2. **Installer Ubuntu sur une VM**
@@ -59,12 +57,18 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 
 ### Création d'une VM sous Proxmox
 1. **Importer Ubuntu Server 24.04 LTS** dans Proxmox.
+![Capture_decran_2025-02-05_144246](https://github.com/user-attachments/assets/a55f6d57-e3a3-4b9f-b3ef-63d3be1731a8)
+![Capture_decran_2025-02-05_144133](https://github.com/user-attachments/assets/95defdb0-d78a-4e49-8d50-62c3e6e842fe)
+
 2. **Créer une nouvelle VM** avec les paramètres suivants :
    - **Port** : 121
    - **Taille du disque** : 50 Go
    - **Stockage** : HDD Thin Pool
    - **Mémoire RAM** : 4096 Mo (4 Go)
-   - **Bridge réseau** : `vmbr1`
+   - **Bridge réseau** : `vmbr1`  
+![Capture_decran_2025-02-05_152635](https://github.com/user-attachments/assets/c369c4a4-346f-41eb-b8ae-1eb9e57852d8)  
+![Capture_decran_2025-02-05_152836](https://github.com/user-attachments/assets/b20927dd-a0bc-4e98-8f36-3404c6da18ff)
+
 ## Installation de Ubuntu Server 24.04 LTS
 ### Étapes de l’installation
 1. **Choisir la langue** et la **langue du clavier**.
