@@ -36,9 +36,19 @@ Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
 
 ## DHCP
 
+pool :
+
+[?]
+
 ## DNS
 
+Zone :
+
+[?]
+
 ## NTP
+
+On a configure un service NTP pour assurer la synchronisation des horloges des machines
 
 ## File Server
 
@@ -57,8 +67,6 @@ Le serveur à les rôles :
 * Active Directory Domain Services
 
 [vérifier]
-
-# GPO
 
 # Sécurité
 
