@@ -257,16 +257,18 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
    - Remplir les champs suivants :
      - **Hostname** : `<nom_de_l’agent>`
      - **Groupes** : `Linux Servers`
-     - **Templates** : `Linux by Zabbix agent`
-   - Cliquer sur `Add`.  
+     - **Templates** : `Linux by Zabbix agent`  
 ![chrome_lRt24DEOvm](https://github.com/user-attachments/assets/a4b54334-1f26-46b6-894b-aa0aae10283e)
+![chrome_RHVSSb0c6o](https://github.com/user-attachments/assets/9c69d7f7-5603-44f0-972e-d0768534d4b1)
+![chrome_h1GU9BEXKb](https://github.com/user-attachments/assets/2d033b53-8785-4fb9-8592-f2b72e13663a)
 
-3. **Configurer l’interface de communication de l’agent** :
-   - Ajouter une **interface agent**.
+   - Ajouter une **interface agent**.(appuyer sur le add en dessous de interfaces)
    - **Adresse IP** : `<adresse_IP_de_l’agent>` (vue avec `ip a`).
    - **Port** : `10050` (par défaut pour Zabbix Agent).
+![chrome_2JOo1ZNsdI](https://github.com/user-attachments/assets/f7dbcbaa-f341-49f8-94c7-70607adbdc4f)
+
    - Valider avec `Add`.
-,n;
+
 
 
 
