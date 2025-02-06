@@ -258,11 +258,11 @@ Nous choisissons l'option **"Graphic Install"** pour effectuer l'installation vi
 
 3. Nous entrons l’adresse IP de la machine virtuelle ainsi que son masque de sous-réseau.
 
-PHOTO
+![image](https://github.com/user-attachments/assets/c84a1902-d51e-49df-8614-a9928acb877f)
 
 4. Nous indiquons l’adresse IP de la passerelle par défaut.
 
-PHOTO
+![image](https://github.com/user-attachments/assets/a314cd04-b516-486b-a7b7-df2b8a5aa8b3)
 
 5. Nous saisissons l’adresse IP du serveur de noms.
 
@@ -364,15 +364,7 @@ Nous appuyons sur **"Continuer"** pour finaliser l'installation du système d’
 ![image](https://github.com/user-attachments/assets/0b048fc5-8414-4005-87fb-2c3ef370d5f0)
 
 
-A supprimer ce qu'il y a en dessous:
-
-On commence par configurer la vm et configurer le services réseau de celle-ci avec son adresse ip
-
-<img width="987" alt="Capture d’écran 2025-02-04 à 14 53 03" src="https://github.com/user-attachments/assets/1ce45172-7472-466e-8706-0e027b2df6bf" />
-
-On configure l'adresse de la passerelle
-
-<img width="920" alt="Capture d’écran 2025-02-04 à 14 53 21" src="https://github.com/user-attachments/assets/a3ae94bf-cdb7-4a15-89fd-0576f491f6da" />
+02-04 à 14 53 21" src="https://github.com/user-attachments/assets/a3ae94bf-cdb7-4a15-89fd-0576f491f6da" />
 
 
 ### 1.5. Vérification et Dépannage du Service
