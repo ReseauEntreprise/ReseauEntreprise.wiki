@@ -193,6 +193,8 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
    - **User** : zabbix
    - **Password** : zabbix
    - **Server Name** : Monitoring
+![Capture_decran_2025-02-05_172753](https://github.com/user-attachments/assets/f0b29254-f6c4-4edf-ac8d-6fe070273fac)
+
 3. **Continuer jusqu’à la fin de l’installation (Next → Finish)**
 ###  Se connecter à Zabbix
 1. **Ouvrir l’interface de connexion** : `http://ub24m/zabbix`
