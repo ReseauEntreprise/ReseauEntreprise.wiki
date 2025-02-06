@@ -86,6 +86,8 @@ Pour les employés
 
 Pour la maintenance
 
+Policies : On demande une complexité minimum pour les mots de passe
+
 # Sécurité
 
 ## Antivirus
