@@ -44,6 +44,20 @@ Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
 
 # Rôles FSMO
 
+Les rôles sont configurés avec Manage > add Roles and Features
+
+Le serveur à les rôles :
+
+* DNS
+
+* File and Storage Services
+
+* DHCP Server
+
+* Active Directory Domain Services
+
+[vérifier]
+
 # GPO
 
 # Sécurité
