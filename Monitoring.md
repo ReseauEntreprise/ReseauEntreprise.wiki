@@ -86,7 +86,8 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 4. **Ne pas configurer de proxy**.
 5. **Choisir le bon stockage** et valider.
 6. **Définir un nom de serveur, un nom d’utilisateur et un mot de passe**.
-![image](https://github.com/user-attachments/assets/9bde6223-6d5a-470d-a4fc-e9ba9d8e5e97)
+
+![Capture_decran_2025-02-05_152836](https://github.com/user-attachments/assets/a5e8086a-2feb-4912-ad21-61e6271fa71e)
 
 7. **Passer l’étape "Skip for now"**.
 ![image](https://github.com/user-attachments/assets/f7ed1d3e-2b53-413c-9808-7f72ad41b8d1)
