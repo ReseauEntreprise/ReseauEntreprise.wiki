@@ -266,9 +266,7 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
    - **Adresse IP** : `<adresse_IP_de_l’agent>` (vue avec `ip a`).
    - **Port** : `10050` (par défaut pour Zabbix Agent).
    - Valider avec `Add`.
-
-
-
+,n;
 
 
 
