@@ -145,6 +145,16 @@ http_port 3128
 
 # Passage vers https
 
+```
+sudo apt update
+sudo apt install certbot python3-certbot-nginx -y
+
+sudo certbot --nginx -d bephec.org -d www.bephec.org
+
+```
+
+```
+```
 
 
 ## 1. Configuration du Service Web
