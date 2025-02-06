@@ -145,6 +145,8 @@ http_port 3128
 
 # Passage vers https
 
+## Serveur Web 
+
 ```
 sudo apt update
 sudo apt install certbot python3-certbot-nginx -y
@@ -152,10 +154,107 @@ sudo apt install certbot python3-certbot-nginx -y
 sudo certbot --nginx -d bephec.org -d www.bephec.org
 
 ```
+react-site
+```
+server {
+    listen 80;
+    server_name bephec.org www.bephec.org;
+    return 301 https://$host$request_uri;  # Redirection vers HTTPS
+}
+
+server {
+    listen 443 ssl;
+    server_name bephec.org www.bephec.org;
+
+    ssl_certificate /etc/letsencrypt/live/bephec.org/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/bephec.org/privkey.pem;
+
+    root /var/www/react-site-deploy;
+    index index.html;
+
+    location / {
+        try_files $uri /index.html;
+    }
+
+    error_page 404 /index.html;
+}
+```
+
+
+```
+sudo nginx -t
+sudo systemctl restart nginx
+```
+## Reverse Proxy
+
+/etc/nginx/sites-available/monreverseproxy
+
+```
+server {
+    listen 80;
+    server_name bephec.org www.bephec.org;
+    return 301 https://$host$request_uri;  # Redirection vers HTTPS
+}
+
+server {
+    listen 443 ssl;
+    server_name bephec.org www.bephec.org;
+
+    ssl_certificate /etc/letsencrypt/live/bephec.org/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/bephec.org/privkey.pem;
+
+    location / {
+        proxy_pass http://10.1.0.22:443;  # Redirection vers le serveur web
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
 
 ```
 ```
+sudo nginx -t
+sudo systemctl reload nginx
 
+```
+
+/etc/nginx/nginx.conf 
+
+```
+ssl_protocols TLSv1.2 TLSv1.3;
+ssl_ciphers "ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384";
+ssl_prefer_server_ciphers on;
+ssl_session_cache shared:SSL:50m;
+ssl_session_timeout 1d;
+add_header X-Frame-Options DENY;
+add_header X-Content-Type-Options nosniff;
+add_header X-XSS-Protection "1; mode=block";
+add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+
+```
+
+```
+sudo nginx -t
+sudo systemctl reload nginx
+```
+
+## Proxy
+
+/etc/squid/squid.conf
+
+```
+http_port 3128 intercept
+https_port 3129 cert=/etc/letsencrypt/live/bephec.org/fullchain.pem key=/etc/letsencrypt/live/bephec.org/privkey.pem
+acl SSL_ports port 443
+http_access deny !SSL_ports
+
+```
+
+```
+sudo systemctl restart squid
+
+```
 
 ## 1. Configuration du Service Web
 ### 1.1. Présentation du Service
