@@ -36,9 +36,15 @@ Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
 
 ## DHCP
 
-pool :
+pools :
 
-[?]
+VLAN 10 :
+
+IPs de 10.2.10.10 à 10.2.10.110
+
+VLAN 20 :
+
+IPs de 10.2.20.10 à 10.2.20.110
 
 ## DNS
 
