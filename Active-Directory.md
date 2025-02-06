@@ -90,4 +90,8 @@ Policies :
 
 ## Antivirus
 
+# Bibliographie
+
+https://learn.microsoft.com/en-us/answers/questions/1659509/group-policy-enable-remote-desktop-on-pcs-select-a
+
 
