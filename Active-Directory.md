@@ -8,6 +8,8 @@ Une fois connecté à Proxmox, il faut créer une VM.
 
 On utilise une ISO Windows et on ajoute aussi une autre ISO pour le driver virtio.
 
+L'ISO Windows peut être téléchargé ici : https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US et le driver virtio ici : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso
+
 ![image](https://github.com/user-attachments/assets/85c9ff90-a60d-4b65-ab83-dc510b5745f3)
 
 configuration système :
