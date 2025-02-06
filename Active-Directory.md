@@ -66,14 +66,6 @@ Les rôles sont configurés avec Manage > add Roles and Features
 
 Le serveur a les rôles :
 
-* DNS
-
-* File and Storage Services
-
-* DHCP Server
-
-* Active Directory Domain Services
-
 [vérifier]
 
 # GPO
