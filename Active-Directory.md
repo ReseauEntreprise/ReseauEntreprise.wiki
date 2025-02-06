@@ -62,7 +62,7 @@ On a configure un service NTP pour assurer la synchronisation des horloges des m
 
 Les rôles sont configurés avec Manage > add Roles and Features
 
-Le serveur à les rôles :
+Le serveur a les rôles :
 
 * DNS
 
