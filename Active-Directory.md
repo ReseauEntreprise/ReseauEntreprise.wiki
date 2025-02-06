@@ -56,6 +56,8 @@ Zone :
 
 On a configure un service NTP pour assurer la synchronisation des horloges des machines
 
+On choisit bien la time zone "(UTC+01:00) Brussels".
+
 ## File Server
 
 # Rôles FSMO
