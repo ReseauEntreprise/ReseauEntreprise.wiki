@@ -74,6 +74,18 @@ Le serveur à les rôles :
 
 [vérifier]
 
+# GPO
+
+Notre domaine est bephec.orb
+
+## GPO_EMPLOYEE
+
+Pour les employés
+
+## GPO_IT
+
+Pour la maintenance
+
 # Sécurité
 
 ## Antivirus
