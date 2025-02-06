@@ -36,7 +36,10 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
 ### Installation de Debian
 Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 1. **Télécharger Ubuntu**
-- [Téléchargement officiel de Ubuntu](https://ubuntu.com/download)
+- [Téléchargement officiel de Ubuntu](https://ubuntu.com/download)  
+![Capture_decran_2025-02-05_144133](https://github.com/user-attachments/assets/c0e61c2e-4b4b-406f-aadf-e55008bbd302)  
+![Capture_decran_2025-02-05_144246](https://github.com/user-attachments/assets/5cb1aa59-f301-493e-8528-4ca82f022f34)
+
 - Choisir une version stable adaptée (ex : Ubuntu 24.04 LTS)
 2. **Installer Ubuntu sur une VM**
 - Configuration basique : choisir les paquets essentiels
