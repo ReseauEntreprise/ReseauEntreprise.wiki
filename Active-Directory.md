@@ -80,13 +80,19 @@ Le serveur a les rôles :
 
 Notre domaine est bephec.orb
 
-## groupe Utilisateur
+## groupe EMPLOYEES
 
 Policies :
 
 * On demande une complexité minimum pour les mots de passe
 
 * ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
+
+## groupe IT
+
+## groupe Utilisateur
+
+Comprend les groupes EMPLOYEES et IT
 
 # Sécurité
 
