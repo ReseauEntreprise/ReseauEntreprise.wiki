@@ -84,15 +84,15 @@ Notre domaine est bephec.orb
 
 Policies :
 
+## groupe IT
+
+## groupe Utilisateur
+
 * On demande une complexité minimum pour les mots de passe
 
 * ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
 
 * Pour le NTP on utilise be.pool.ntp.org comme serveur NTP
-
-## groupe IT
-
-## groupe Utilisateur
 
 Comprend les groupes EMPLOYEES et IT
 
