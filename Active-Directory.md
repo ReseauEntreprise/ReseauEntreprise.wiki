@@ -88,6 +88,8 @@ Policies :
 
 * ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
 
+* Pour le NTP on utilise be.pool.ntp.org comme serveur NTP
+
 ## groupe IT
 
 ## groupe Utilisateur
