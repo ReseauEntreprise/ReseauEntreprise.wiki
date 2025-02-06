@@ -217,9 +217,16 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
      Server=<adresse_ip_du_serveur_Zabbix>
      ServerActive=<adresse_ip_du_serveur_Zabbix>
      Hostname=<nom_de_la_machine>
-     ```
-   - Remplacez `<adresse_ip_du_serveur_Zabbix>` par l'adresse IP du serveur Zabbix.
-   - Remplacez `<nom_de_la_machine>` par le nom de la machine cible.
+
+   ```
+
+   - Remplacez `<adresse_ip_du_serveur_Zabbix>` par l'adresse IP du serveur Zabbix.   
+![NVIDIA_Overlay_KCwXuj8IG5](https://github.com/user-attachments/assets/4d26994e-544f-45ba-a63c-aadd8298889b)
+![NVIDIA_Overlay_AYQZbPUjnq](https://github.com/user-attachments/assets/147aea86-8383-4485-bede-5b839896a296)
+
+   - Remplacez `<nom_de_la_machine>` par le nom de la machine cible.  
+![NVIDIA_Overlay_AYQZbPUjnq](https://github.com/user-attachments/assets/2b90d36c-10db-4d0c-8b0d-2062e158ec80)
+
 ### Démarrer et activer l'agent Zabbix
 3. **Redémarrer l’agent après modification** :
    ```bash
@@ -251,7 +258,8 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
      - **Hostname** : `<nom_de_l’agent>`
      - **Groupes** : `Linux Servers`
      - **Templates** : `Linux by Zabbix agent`
-   - Cliquer sur `Add`.
+   - Cliquer sur `Add`.  
+![chrome_lRt24DEOvm](https://github.com/user-attachments/assets/a4b54334-1f26-46b6-894b-aa0aae10283e)
 
 3. **Configurer l’interface de communication de l’agent** :
    - Ajouter une **interface agent**.
