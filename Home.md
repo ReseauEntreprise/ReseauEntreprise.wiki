@@ -31,13 +31,13 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 | **Coordinateur de Projet**               | HUYBRECHTS Louis                                                                                     |
 | **Responsable Sécurité**                 | ZHENG Weili, BIERMEZ Nicolas, NEUT Hugo                                                              |
 | **Responsable Mail**                     | POLLART Julien, YANDO Noël                                                                           |
-| **Responsable Services Web**             | NOPPE Hugo, BIERMEZ Nicolas, HUYBRECHTS Louis, DERRUINE Gaspard, Devroie Lilian, Laroy Alex                                   |
+| **Responsable Services Web**             | NOPPE Hugo, BIERMEZ Nicolas, HUYBRECHTS Louis, DERRUINE Gaspard, Devroie Lilian, Laroy Alex                                   | **Responsable Monitoring**               | WASIQ Yassa, MONÉ CANADELL Fabian, LANNOYE Aurélien, YANDO Noël                                      |
 | **Responsable Infrastructure**           | BIERMEZ Nicolas, DELIME Thibault, JACOBS Alexis, POLLART Julien, YANDO Noël                          |
 | **Responsable Rapports**                 | ABRAHAM Louis, VERVAEREN Lucien, YANDO Noël                                                          |
 | **Responsable du Temps / Tâches**        | YANDO Noël, LAROY Alex                                                                              |
 | **Responsable Communication Intergroupes** | LAROY Alex, VERVAEREN Lucien                                                                        |
-| **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien, MONÉ CANADELL Fabian, LANNOYE Aurélien                |
-| **Not assigned yet**            |  WASIQ Yassa,                                                                                                 |
+| **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien, MONÉ CANADELL Fabian, LANNOYE Aurélien, WASIQ Yassa                |
+
 
 ### Organisation du groupe
 Chaque jour, 2 réunions sont organisées pour mettre en commun ce qui a été fait et répartir les tâches : une chaque matin à 9h30 et une chaque fin de journée à 16h. Les présences sont obligatoires à chaque réunion et entre celles-ci sauf justification valide.  
@@ -70,11 +70,11 @@ Chaque jour, une réunion inter-groupes est organisée avec les coordinateurs, l
 ## **Outils et Technologies Utilisés**
 > @@ A MODIFIER @@
 - **Virtualisation** : Proxmox VE  
-- **Sécurité** : pfSense/OPNsense, OpenVPN/WireGuard  
-- **Services** : Active Directory/LDAP, DNS, SMTP/IMAP, Nginx/Apache  
-- **Monitoring** : Zabbix, ELK Stack  
+- **Sécurité** : pfSense, OpenVPN
+- **Services** : Active Directory/LDAP, DNS, [SMTP/IMAP] optionnel , Nginx
+- **Monitoring** : Zabbix 
 - **Automatisation** : Scripts Bash, PowerShell  
-- **Gestion de projet** : Kanban, GitHub, Teams, Discord
+- **Gestion de projet** : GitHub, Teams, Discord
 
 ---
 
@@ -94,5 +94,5 @@ Les professeurs référents sont :
 
 ---
 
-### **Dernière mise à jour** :  03-02-25
+### **Dernière mise à jour** :  06-02-25
 *Merci de consulter régulièrement le Wiki pour les dernières informations et mises à jour du projet.*
