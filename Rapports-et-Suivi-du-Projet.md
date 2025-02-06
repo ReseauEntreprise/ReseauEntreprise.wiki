@@ -311,14 +311,14 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 | NOPPE Hugo             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
 | DERRUINE Gaspard       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
 | DELIME Thibault        |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ❌       |     ❌      |              |                 |                 |                     |
-| JACOBS Alexis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     | 
-| ABRAHAM Louis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     |
-| LAROY Alex             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     |
-| ADAM Edouard           |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     |
-| DEVROIE Lilian         |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     |
-| WASIQ Yassa            |      ⚠️      |      ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ❌       |              |                 |                 |                     |
-| LANNOYE Aurélien       |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     |
-| MONÉ CANADELL Fabian   |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |      ✅       |              |                 |                 |                     
+| JACOBS Alexis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     | 
+| ABRAHAM Louis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| LAROY Alex             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| ADAM Edouard           |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| DEVROIE Lilian         |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| WASIQ Yassa            |      ⚠️      |      ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| LANNOYE Aurélien       |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     |
+| MONÉ CANADELL Fabian   |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |              |                 |                 |                     
 
 ---
 
