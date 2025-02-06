@@ -201,8 +201,63 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
 2. **Entrer les identifiants** :
    - **Username** : Admin
    - **Password** : zabbix
+## Installation et configuration de Zabbix Agent
+### Installation de l'agent Zabbix
+1. **Installer `zabbix-agent`** :
+   ```bash
+   sudo apt install zabbix-agent -y
+   ```
+### Configuration de l'agent Zabbix
+2. **Modifier le fichier de configuration de l'agent** :
+   ```bash
+   sudo vim /etc/zabbix/zabbix_agentd.conf
+   ```
+   - Modifier les paramètres suivants :
+     ```ini
+     Server=<adresse_ip_du_serveur_Zabbix>
+     ServerActive=<adresse_ip_du_serveur_Zabbix>
+     Hostname=<nom_de_la_machine>
+     ```
+   - Remplacez `<adresse_ip_du_serveur_Zabbix>` par l'adresse IP du serveur Zabbix.
+   - Remplacez `<nom_de_la_machine>` par le nom de la machine cible.
+### Démarrer et activer l'agent Zabbix
+3. **Redémarrer l’agent après modification** :
+   ```bash
+   sudo systemctl restart zabbix-agent
+   ```
+4. **Vérifier les logs pour s’assurer que l’agent fonctionne correctement** :
+   ```bash
+   tail -f /var/log/zabbix/zabbix_agentd.log
+   ```
 
+5. **Récupérer l'adresse IP de l'agent** :
+   ```bash
+   ip a
+   ```
+   Notez l'adresse IP de l'interface réseau utilisée pour la connexion.
+## Ajout de l’agent dans l’interface Zabbix
+1. **Accéder à l’interface Zabbix** :
+   - Ouvrir un navigateur et entrer l’URL :
+     ```
+     http://<ip_du_serveur_zabbix>/zabbix
+     ```
+   - Se connecter avec :
+     - **Username** : Admin
+     - **Password** : zabbix
 
+2. **Ajouter un nouvel hôte (agent Zabbix)** :
+   - Aller dans `Configuration` → `Hosts` → `Create`.
+   - Remplir les champs suivants :
+     - **Hostname** : `<nom_de_l’agent>`
+     - **Groupes** : `Linux Servers`
+     - **Templates** : `Linux by Zabbix agent`
+   - Cliquer sur `Add`.
+
+3. **Configurer l’interface de communication de l’agent** :
+   - Ajouter une **interface agent**.
+   - **Adresse IP** : `<adresse_IP_de_l’agent>` (vue avec `ip a`).
+   - **Port** : `10050` (par défaut pour Zabbix Agent).
+   - Valider avec `Add`.
 
 
 
