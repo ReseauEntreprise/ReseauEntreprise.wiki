@@ -78,7 +78,7 @@ Le serveur a les rôles :
 
 Notre domaine est bephec.orb
 
-## Utilisateur
+## groupe Utilisateur
 
 Policies :
 
