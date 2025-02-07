@@ -24,3 +24,16 @@
 
 ## Pfsense LAN
 
+### Règles WAN
+
+<img width="1177" alt="image" src="https://github.com/user-attachments/assets/5a65d5d5-5545-41f4-bf52-7331f18f6998" />
+
+## Règles VLAN10_AD
+
+<img width="1177" alt="image" src="https://github.com/user-attachments/assets/7005aeb0-db97-4b84-9f96-dc97a39e96fa" />
+
+
+## Règles VLAN20_MONITORING
+
+
+<img width="1164" alt="image" src="https://github.com/user-attachments/assets/b9e090b2-e930-43ac-9027-3f3a2dc15d0d" />
