@@ -97,6 +97,10 @@ Le serveur a les rôles :
 
 Notre domaine est bephec.org
 
+Nous avons créé deux OU :
+
+![image10](https://github.com/user-attachments/assets/549bbe33-ec80-400a-8b49-cbf1dbd43d2d)
+
 ## groupe EMPLOYEES
 
 Policies :
