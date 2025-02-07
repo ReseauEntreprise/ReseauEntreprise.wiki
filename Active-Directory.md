@@ -218,6 +218,8 @@ Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service WinDefend
 ```
 
+![2025-02-07_09h51m29s_internal - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/a1c4b512-dbe2-4c8d-a2d7-f7ebaecd7313)
+
 ### Déployer Windows Defender via GPO
 
    ```
@@ -226,6 +228,8 @@ Start-Service WinDefend
    ```
    gpupdate /force
    ```
+
+![2025-02-07_09h48m08s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/ba7376e9-5dc5-4d4b-a8a0-ad395d6cf0d8)
 
 ### Vérifier Defender sur tous les Clients du Domaine
 ```
@@ -247,9 +251,6 @@ foreach ($client in $clients) {
    ```
 4. Activer "Définir la source des mises à jour" et indiquer `http://<Adresse_WSUS>`.
 
-![2025-02-07_09h47m49s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/b4d0e37c-ab3a-4332-8126-88dfd1bc9e1c)
-![2025-02-07_09h48m08s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/ba7376e9-5dc5-4d4b-a8a0-ad395d6cf0d8)
-![2025-02-07_09h51m29s_internal - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/a1c4b512-dbe2-4c8d-a2d7-f7ebaecd7313)
 ![2025-02-07_10h03m52s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/f4dae5af-da8b-48b1-8ecc-2ba2c2811a6e)
 
 
