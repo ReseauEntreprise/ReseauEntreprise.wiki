@@ -67,13 +67,14 @@ Chaque jour, une réunion inter-groupes est organisée avec les coordinateurs, l
 ---
 
 ## **Outils et Technologies Utilisés**
-> @@ A MODIFIER @@
+- **Documentation** : [GitHub Wiki](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Home)
+- Gestionnaire de temps : [Clockify](https://app.clockify.me/dashboard)
 - **Virtualisation** : Proxmox VE  
 - **Sécurité** : pfSense, OpenVPN
 - **Services** : Active Directory/LDAP, DNS, [SMTP/IMAP] optionnel , Nginx
 - **Monitoring** : Zabbix 
 - **Automatisation** : Scripts Bash, PowerShell  
-- **Gestion de projet** : GitHub, Teams, Discord
+- **Gestion de projet** : [GitHub](https://github.com/ReseauEntreprise/ReseauEntreprise), Teams, Discord
 
 ---
 
@@ -83,7 +84,6 @@ Pour toute question concernant le projet ou l'infrastructure, veuillez contacter
 
 - **HUYBRECHTS Louis** (Coordinateur de Projet) : *l.huybrechts@students.ephec.be*  
 - **VERVAEREN Lucien** (Responsable Communication Intergroupes) : *l.vervaeren@students.ephec.be*
-- **LAROY Alex** (Responsable Communication Intergroupes) : *a.laroy@students.ephec.be*
 
 Les professeurs référents sont :
 
