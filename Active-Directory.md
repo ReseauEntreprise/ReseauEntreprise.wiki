@@ -200,39 +200,34 @@ Policies :
 ```
 Get-Service -Name WinDefend
 ```
-Si le statut est **Running**, Defender est actif. Sinon, active-le :
+Si le statut est **Running**, Defender est actif :
 ```
 Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service -Name WinDefend
 ```
 
-## Activer Windows Defender sur les Clients du Domaine
+### Activer Windows Defender sur les Clients du Domaine
 
-### Vérifier l'état de Defender sur un client
+#### Vérifier l'état de Defender sur un client
 ```
 Get-MpComputerStatus
 ```
-Si **AMRunningMode** est **Normal**, Defender est actif. Sinon, active-le :
+Si **AMRunningMode** est **Normal**, Defender est actif :
 ```
 Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service WinDefend
 ```
 
-## Déployer Windows Defender via GPO
+### Déployer Windows Defender via GPO
 
-1. **Ouvre** `gpmc.msc` sur le DC.
-2. Va dans :
    ```
    Configuration ordinateur > Stratégies > Modèles d'administration > Composants Windows > Windows Defender Antivirus
    ```
-3. **Active** "Activer Windows Defender Antivirus".
-4. **Désactive** "Désactiver Windows Defender Antivirus".
-5. Applique immédiatement la stratégie avec :
    ```
    gpupdate /force
    ```
 
-## Vérifier Defender sur tous les Clients du Domaine
+### Vérifier Defender sur tous les Clients du Domaine
 ```
 $clients = Get-ADComputer -Filter * | Select-Object -ExpandProperty Name
 foreach ($client in $clients) {
@@ -240,7 +235,7 @@ foreach ($client in $clients) {
 }
 ```
 
-## Déployer les mises à jour via WSUS
+### Déployer les mises à jour via WSUS
 1. **Installer WSUS** sur le serveur :
    ```
    Install-WindowsFeature -Name UpdateServices -IncludeManagementTools
@@ -250,12 +245,7 @@ foreach ($client in $clients) {
    ```
    Configuration ordinateur > Stratégies > Modèles d'administration > Composants Windows > Windows Defender Antivirus > Mises à jour
    ```
-4. Active "Définir la source des mises à jour" et indique `http://<Adresse_WSUS>`.
-
-## Conclusion
-- Windows Defender protège les clients et le DC.
-- GPO + PowerShell permettent une gestion centralisée.
-- WSUS assure les mises à jour sur un réseau restreint.
+4. Activer "Définir la source des mises à jour" et indiquer `http://<Adresse_WSUS>`.
 
 ![2025-02-07_09h47m49s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/b4d0e37c-ab3a-4332-8126-88dfd1bc9e1c)
 ![2025-02-07_09h48m08s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/ba7376e9-5dc5-4d4b-a8a0-ad395d6cf0d8)
