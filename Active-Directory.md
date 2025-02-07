@@ -95,7 +95,7 @@ Le serveur a les rôles :
 
 # GPO
 
-Nous allons maintenant créer un GPO appelé "Etudiants Policy" afin de donner certains droits aux utilisateurs du groupe "etudiants" que nous avons créé. Pour ce faire, nous allons dans l'onglet "Tools" puis dans l'option "Group Policy Management".
+Nous allons maintenant créer un GPO appelé "Utilisateurs Policy" afin de donner certains droits aux utilisateurs du groupe "utilisateurs" que nous avons créé. Pour ce faire, nous allons dans l'onglet "Tools" puis dans l'option "Group Policy Management".
 
 ![386972557-98103140-39f6-4f56-af34-9bf34cccc395](https://github.com/user-attachments/assets/a7e8b878-61ed-471c-b253-22eecfb611d9)
 
@@ -132,7 +132,7 @@ Nous pouvons ensuite constaté que le paramètre a correctement été activé.
 
 ## Activation du RDP pour les utilisateurs
 
-Afin d'autoriser la connexion RDP pour tous les membres du groupe "etudiants", nous allons éditer le paramètre "Allow users to connect remotely by using Remote Desktop Services" qui se trouve dans le dossier "Connections" qui se trouve lui-même dans le dossier "Remote Desktop Sessions".
+Afin d'autoriser la connexion RDP pour tous les membres du groupe "utilisateurs", nous allons éditer le paramètre "Allow users to connect remotely by using Remote Desktop Services" qui se trouve dans le dossier "Connections" qui se trouve lui-même dans le dossier "Remote Desktop Sessions".
 
 ![387123531-e5a9b58f-3a55-4b5b-9f2f-8316cd6af1b6](https://github.com/user-attachments/assets/e96afb3e-7ea5-43bd-88f0-cbaae287c58a)
 
@@ -140,17 +140,17 @@ Nous cochons l'option "Enabled" afin de l'activer.
 
 Nous pouvons ensuite constaté que le paramètre a correctement été activé.
 
-Maintenant que nous avons modifier les différents paramètres de notre GPO, nous allons pouvoir le lié à notre groupe étudiants afin que les politiques que nous avons configurés dans le GPO puissent s'appliquer à tous les utilisateurs de ce groupe.
+Maintenant que nous avons modifier les différents paramètres de notre GPO, nous allons pouvoir le lié à notre groupe utilisateurs afin que les politiques que nous avons configurés dans le GPO puissent s'appliquer à tous les utilisateurs de ce groupe.
 
 Pour ce faire, nous faisons un clic droit sur l'Organizational Unit "groupes" et choisissons l'option "Link an Existing GPO".
 
-Nous choisissons notre domaine "stu24.lab" et notre GPO "Etudiants Policy"
+Nous choisissons notre domaine "stu24.lab" et notre GPO "Utilisateurs Policy"
 
-Nous retournons dans notre "Etudiants Policy" et dans la partie "Security Filtering", nous pouvons gérer les groupes d'utilisateurs qui peuvent utiliser ce GPO. Nous allons ajouter le groupe "etudiants" en appuyant sur l'option "Add".
+Nous retournons dans notre "Utilisateurs Policy" et dans la partie "Security Filtering", nous pouvons gérer les groupes d'utilisateurs qui peuvent utiliser ce GPO. Nous allons ajouter le groupe "utilisateurs" en appuyant sur l'option "Add".
 
-Nous allons également retirer les "Authenticated Users" pour que seuls les utilisateurs connectés qui font parties du group "etudiants" puissent utiliser ce GPO.
+Nous allons également retirer les "Authenticated Users" pour que seuls les utilisateurs connectés qui font parties du group "utilisateurs" puissent utiliser ce GPO.
 
-Nous pouvons maintenant observer que seul le groupe "etudiants" et donc ses utilisateurs ont accès au GPO "Etudiants Policy".
+Nous pouvons maintenant observer que seul le groupe "utilisateurs" et donc ses utilisateurs ont accès au GPO "Utilisateurs Policy".
 
 Notre domaine est bephec.org
 
