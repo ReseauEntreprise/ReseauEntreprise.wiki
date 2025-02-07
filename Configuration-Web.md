@@ -543,5 +543,3 @@ Nous appuyons sur **"Continuer"** pour finaliser l'installation du système d’
 
 02-04 à 14 53 21" src="https://github.com/user-attachments/assets/a3ae94bf-cdb7-4a15-89fd-0576f491f6da" />
 
-
-### 1.5. Vérification et Dépannage du Service
