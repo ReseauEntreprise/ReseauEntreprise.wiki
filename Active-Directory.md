@@ -194,6 +194,14 @@ Policies :
 
 ## Antivirus
 
+![2025-02-07_09h47m49s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/b4d0e37c-ab3a-4332-8126-88dfd1bc9e1c)
+![2025-02-07_09h48m08s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/ba7376e9-5dc5-4d4b-a8a0-ad395d6cf0d8)
+![2025-02-07_09h51m29s_internal - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/a1c4b512-dbe2-4c8d-a2d7-f7ebaecd7313)
+![2025-02-07_10h03m05s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/95c88237-2b61-4c5f-9a61-da8ad2b
+![2025-02-07_10h03m52s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/f4dae5af-da8b-48b1-8ecc-2ba2c2811a6e)
+827d4)
+
+
 # Bibliographie
 
 https://learn.microsoft.com/en-us/answers/questions/1659509/group-policy-enable-remote-desktop-on-pcs-select-a
