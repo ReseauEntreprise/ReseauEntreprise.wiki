@@ -352,8 +352,7 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 ## **Ordre du jour :**  
 - Mise en commun des avancées.  
 - Définition des tâches restantes.  
-- Planification des actions à réaliser ce soir et demain matin.  
-- Objectifs à atteindre d’ici demain midi.  
+- Planification des actions et de la documentation à réaliser. 
 
 ---
 
