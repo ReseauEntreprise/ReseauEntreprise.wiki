@@ -14,6 +14,9 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 ### Schéma de la Topologie
 ![image](https://github.com/user-attachments/assets/55c47699-26d8-4fad-9c4a-28fdad3a9acf)
 
+![image](https://github.com/user-attachments/assets/b9ac091f-48eb-4928-95f0-b0a84fd93236)
+
+
 
 ### Topologie physique
 
