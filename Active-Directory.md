@@ -160,9 +160,15 @@ Nous avons créé deux OU :
 
 ## groupe EMPLOYEES
 
-## groupe IT
+Policies :
 
-## groupe Utilisateur
+* On demande une complexité minimum pour les mots de passe
+
+* ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
+
+* Pour le NTP on utilise be.pool.ntp.org comme serveur NTP
+
+## groupe IT
 
 Policies :
 
@@ -172,7 +178,17 @@ Policies :
 
 * Pour le NTP on utilise be.pool.ntp.org comme serveur NTP
 
+## groupe Utilisateur
+
 Comprend les groupes EMPLOYEES et IT
+
+Policies :
+
+* On demande une complexité minimum pour les mots de passe
+
+* ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
+
+* Pour le NTP on utilise be.pool.ntp.org comme serveur NTP
 
 # Sécurité
 
