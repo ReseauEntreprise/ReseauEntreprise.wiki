@@ -194,11 +194,9 @@ Policies :
 
 ## Antivirus
 
-# Sécurité Active Directory avec Windows Defender
+### Activer Windows Defender sur le Contrôleur de Domaine (DC)
 
-## Activer Windows Defender sur le Contrôleur de Domaine (DC)
-
-### Vérifier si Defender est actif
+#### Vérifier si Defender est actif
 ```
 Get-Service -Name WinDefend
 ```
@@ -230,7 +228,7 @@ Start-Service WinDefend
 3. **Active** "Activer Windows Defender Antivirus".
 4. **Désactive** "Désactiver Windows Defender Antivirus".
 5. Applique immédiatement la stratégie avec :
-   ```cmd
+   ```
    gpupdate /force
    ```
 
