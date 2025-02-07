@@ -2,6 +2,10 @@
 
 ## Pfsense WAN 
 
+### Serveur OpenVPN
+
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/4c93dfa3-e053-41b0-8fc2-e17822fde582" />
+
 ### Règles WAN 
 
 <img width="1171" alt="image" src="https://github.com/user-attachments/assets/403c6d8c-17c9-48de-9276-16d24e28adcf" />
