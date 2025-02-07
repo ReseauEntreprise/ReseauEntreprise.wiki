@@ -208,7 +208,7 @@ Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service -Name WinDefend
 ```
 
-## 🖥️ Activer Windows Defender sur les Clients du Domaine
+## Activer Windows Defender sur les Clients du Domaine
 
 ### Vérifier l'état de Defender sur un client
 ```
@@ -220,7 +220,7 @@ Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service WinDefend
 ```
 
-## 🛠️ Déployer Windows Defender via GPO
+## Déployer Windows Defender via GPO
 
 1. **Ouvre** `gpmc.msc` sur le DC.
 2. Va dans :
@@ -234,7 +234,7 @@ Start-Service WinDefend
    gpupdate /force
    ```
 
-## 🔍 Vérifier Defender sur tous les Clients du Domaine
+## Vérifier Defender sur tous les Clients du Domaine
 ```
 $clients = Get-ADComputer -Filter * | Select-Object -ExpandProperty Name
 foreach ($client in $clients) {
@@ -242,7 +242,7 @@ foreach ($client in $clients) {
 }
 ```
 
-## 🔄 Déployer les mises à jour via WSUS
+## Déployer les mises à jour via WSUS
 1. **Installer WSUS** sur le serveur :
    ```
    Install-WindowsFeature -Name UpdateServices -IncludeManagementTools
@@ -254,7 +254,7 @@ foreach ($client in $clients) {
    ```
 4. Active "Définir la source des mises à jour" et indique `http://<Adresse_WSUS>`.
 
-## ✅ Conclusion
+## Conclusion
 - Windows Defender protège les clients et le DC.
 - GPO + PowerShell permettent une gestion centralisée.
 - WSUS assure les mises à jour sur un réseau restreint.
