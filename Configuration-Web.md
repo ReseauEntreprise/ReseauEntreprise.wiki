@@ -256,6 +256,74 @@ sudo systemctl restart squid
 
 ```
 
+# DevOps
+
+```
+name: CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+      - dev
+  pull_request:
+    branches:
+      - main
+      - dev
+
+jobs:
+  lint-and-test:
+    name: Lint, Dependency Check & Build
+    runs-on: ubuntu-latest
+
+    services:
+      mongo:
+        image: mongo:5.0
+        ports:
+          - 27017:27017
+        options: --quiet
+
+    steps:
+
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Install Frontend Dependencies
+        run: |
+          cd Bephec
+          npm install
+
+      - name: Lint Frontend Code
+        run: |
+          cd Bephec
+          npx eslint .
+
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-build
+          path: Bephec/dist
+```
+
+Le pipeline est déclenché lors des événements suivants :
+
+* Push sur les branches main ou dev.
+
+* Pull request vers main ou dev.
+
+Etapes du pipeline : 
+
+* Récupération du code source
+* Installation de Node.js
+* Installation des dépendances frontend
+* Vérification du code avec ESLint
+* Compilation du frontend
+* Stockage du build en tant qu’artefact
 ## 1. Configuration du Service Web
 ### 1.1. Présentation du Service
 
