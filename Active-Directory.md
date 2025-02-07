@@ -44,7 +44,6 @@ pools :
 
 ![image8](https://github.com/user-attachments/assets/d5cc005f-7c48-462f-b39c-764318ca6cb0)
 
-
 IPs de 10.2.10.10 à 10.2.10.110
 
 Gateway : 10.2.10.254
@@ -62,6 +61,9 @@ DNS : 8.8.8.8
 ## DNS
 
 Nous avons configuré des hosts pour la résolution DNS.
+
+![image9](https://github.com/user-attachments/assets/46bf4f16-34a8-4989-bcdc-7ddc821bd7de)
+
 
 ## NTP
 
