@@ -26,17 +26,16 @@ Chaque membre joue un rôle spécifique dans la gestion et l'administration de l
 
 ### **Répartition des Rôles**
 
-| **Rôle**                                 | **Responsables**                                                                                     |
-|------------------------------------------|------------------------------------------------------------------------------------------------------|
-| **Coordinateur de Projet**               | HUYBRECHTS Louis                                                                                     |
-| **Responsable Sécurité**                 | ZHENG Weili, BIERMEZ Nicolas, NEUT Hugo                                                              |
-| **Responsable Mail**                     | POLLART Julien, YANDO Noël                                                                           |
-| **Responsable Services Web**             | NOPPE Hugo, HUYBRECHTS Louis, DERRUINE Gaspard, Devroie Lilian, Laroy Alex                                   | **Responsable Monitoring**               | WASIQ Yassa, MONÉ CANADELL Fabian, LANNOYE Aurélien, YANDO Noël                                      |
-| **Responsable Infrastructure**           | BIERMEZ Nicolas, DELIME Thibault, JACOBS Alexis, POLLART Julien, YANDO Noël                          |
-| **Responsable Rapports**                 | ABRAHAM Louis, VERVAEREN Lucien, YANDO Noël                                                          |
-| **Responsable du Temps / Tâches**        | YANDO Noël, LAROY Alex                                                                              |
-| **Responsable Communication Intergroupes** | LAROY Alex, VERVAEREN Lucien                                                                        |
-| **Responsable Documentation**            | ADAM Edouard, JACOBS Alexis, VERVAEREN Lucien, MONÉ CANADELL Fabian, LANNOYE Aurélien, WASIQ Yassa                |
+| **Rôle**                                   | **Responsables**                                                                                     |  
+|--------------------------------------------|------------------------------------------------------------------------------------------------------|  
+| **Coordinateur de Projet**                 | HUYBRECHTS Louis                                                                                     |  
+| **Responsable Communication Intergroupes** | VERVAEREN Lucien                                                                                     |  
+| **Equipe Infrastructure**                  | BIERMEZ Nicolas, NEUT Hugo, POLLART Julien, ZHENG Weili                                              |  
+| **Equipe Active Directory**                | ABRAHAM Louis, JACOBS Alexis, NOPPE Hugo                                                             |  
+| **Equipe Web**                             | ADAM Edouard, DERRUINE Gaspard, DEVROYE Lilian                                                       |  
+| **Equipe Monitoring**                      | LANNOYE Aurélien, LAROY Alex, MONE CANADELL Fabian, WASSIQ Yassa                                     |  
+| **ABANDON**                                | DELIME Thibault                                                                                      |  
+
 
 
 ### Organisation du groupe
