@@ -85,7 +85,7 @@ Le protocole ARP est sensible aux attaques ARP Spoofing, où un attaquant peut f
 
 Entrées ARP statiques : Configurez des entrées ARP statiques pour les serveurs afin de garantir une correspondance correcte et immuable entre les adresses IP et MAC.
 
-ligne a mettre dans /etc/network/interfaces: ```post-up ip neighbor add <IP SERVER> lladdr <MAC ADDRESS SERVER> dev vmbr0```
+Ajoutez les lignes suivantes dans /etc/network/interfaces: ```post-up ip neighbor add <IP SERVER> lladdr <MAC ADDRESS SERVER> dev vmbr0```
 
 ### 2. Spanning Tree Protocol (STP)
 
@@ -93,7 +93,7 @@ Le Spanning Tree Protocol (STP) est désactivé par défaut afin d'éviter les b
 
 Réactivation de STP si nécessaire : Si le réseau évolue pour inclure plusieurs bridges, il est recommandé de réactiver STP pour prévenir les boucles réseau et garantir la stabilité de l’infrastructure.
 
-ligne a mettre dans /etc/network/interfaces: ```bridge-stp off```
+Ajoutez les lignes suivantes dans /etc/network/interfaces: ```bridge-stp off```
 
 ### 3. Gestion des VLANs et Isolation
 
