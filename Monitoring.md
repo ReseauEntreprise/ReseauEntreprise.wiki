@@ -370,14 +370,21 @@ sudo systemctl restart rsyslog
 5. Sur l'interface zabbix, créer un nouvel item
 
 - Allez dans Configuration → Hôtes → Sélectionnez l'hôte (client avec un agent).
+
+![image](https://github.com/user-attachments/assets/0a32fd46-e8c4-4351-97ab-40b3d8bb531f)
+
 - Cliquez sur Items → Créer un Item.
 
-Exemple de paramètres :
+![image](https://github.com/user-attachments/assets/4335f996-2245-4896-9aa1-fc61c8346c60)
+
+Exemple de paramètres à entrer :
 
 - Nom : Surveillance des logs application
 - Type : Zabbix agent (active)
 - Clé : log["/var/log/zabbix_client_logs.log"]
 - Type de log : Défaut ou texte brut.
+
+![image](https://github.com/user-attachments/assets/88dc5af1-2382-446a-b892-758fc8ccf905)
 
 6. Créez un trigger
 
