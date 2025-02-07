@@ -42,6 +42,9 @@ pools :
 
 ### VLAN 10 :
 
+![image7](https://github.com/user-attachments/assets/5ba1d099-ad0a-463f-a114-5cb03528f4a4)
+
+
 IPs de 10.2.10.10 à 10.2.10.110
 
 Gateway : 10.2.10.254
