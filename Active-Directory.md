@@ -20,11 +20,13 @@ On lui donne 60 GB de stockage pour être sûr de pouvoir contenir Windows :
 
 ![image4](https://github.com/user-attachments/assets/c80ac774-ad40-47bb-aad4-8ffda6cd478c)
 
-Une fois crée, on lance la machine, on se login, et on installe virtio
+Une fois crée, on lance la machine, on se login, et on installe virtio.
 
 Attention à bien sélectionner "Windows Server xxxx Standard Evaluation (desktop experience)" lors de l'installation
 
 ![image6](https://github.com/user-attachments/assets/a71227ce-8f45-4359-8d39-135c8b9957fa)
+
+Dans le local serveur, on ajoute un nom à notre AD ainsi qu'une timezone adéquate.
 
 # configuration générale
 
@@ -38,19 +40,21 @@ Hardware virtuel : 1 cœur, 8192 MB de RAM, 60 GB de disque
 
 pools :
 
-VLAN 10 :
+### VLAN 10 :
 
 IPs de 10.2.10.10 à 10.2.10.110
 
-VLAN 20 :
+Gateway : 10.2.10.254
+
+### VLAN 20 :
 
 IPs de 10.2.20.10 à 10.2.20.110
 
+Gateway : 10.2.20.254
+
 ## DNS
 
-Zone :
-
-[?]
+Nous avons configuré des hosts pour la résolution DNS.
 
 ## NTP
 
@@ -58,7 +62,11 @@ On a configure un service NTP pour assurer la synchronisation des horloges des m
 
 On choisit bien la time zone "(UTC+01:00) Brussels".
 
+Dans les GPO nous avons ajouté pour nos utilisateurs des rôles NTP pour que les clients puissent se synchroniser.
+
 ## File Server
+
+Le File Serveur a été configuré pour donner accès aux utilisateurs aux différentes ressources.
 
 # Rôles FSMO
 
@@ -66,7 +74,15 @@ Les rôles sont configurés avec Manage > add Roles and Features
 
 Le serveur a les rôles :
 
-[vérifier]
+* Schema Master
+
+* Domain Naming Master
+
+* RID Master
+
+* PDC Emulator
+
+* Infrastructure Master (Maître d’infrastructure)
 
 # GPO
 
