@@ -94,5 +94,5 @@ Les professeurs référents sont :
 
 ---
 
-### **Dernière mise à jour** :  06-02-25
+### **Dernière mise à jour** :  07-02-25
 *Merci de consulter régulièrement le Wiki pour les dernières informations et mises à jour du projet.*
