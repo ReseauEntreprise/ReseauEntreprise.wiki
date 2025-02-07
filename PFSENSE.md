@@ -8,7 +8,7 @@
 
 ### Règles Core
 
-<img width="1191" alt="image" src="https://github.com/user-attachments/assets/77a1c8d5-21e9-42ce-a8e7-cf2d236ab339" />
+<img width="1173" alt="image" src="https://github.com/user-attachments/assets/22ee1920-7b29-4dea-bcef-4363a9e598d1" />
 
 ### Règles DMZ
 
