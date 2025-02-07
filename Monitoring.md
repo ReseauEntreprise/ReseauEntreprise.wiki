@@ -311,6 +311,79 @@ Dans le champ templates, selectionnez Linux by Zabbix agent
 
    - Valider avec `Add`.
 
+## Configuration des logs
+Pour récolter les logs des machines sur lesquels un agent zabbix est installé, nous allons procéder à l'installation de rsyslog.
+### Installation Rsyslog
+#### Sur le client (agent zabbix)
+1. Installer Rsyslog
+```
+   sudo apt update
+   sudo apt install rsyslog
+```
 
+2. Configurer Rsyslog pour envoyer les logs vers le serveur Zabbix
 
+Éditez le fichier `/etc/rsyslog.conf` ou créez une règle spécifique dans `/etc/rsyslog.d.remote.conf.`
+
+Voici un exemple de configuration :
+
+```bash
+   *.* @<IP_SERVEUR_ZABBIX>:514
+```
+
+Remplacez <IP_SERVEUR_ZABBIX> par l'adresse IP du serveur Zabbix.
+
+3. Redémarrez Rsyslog
+```bash
+sudo systemctl restart rsyslog
+```
+
+#### Sur le serveur Zabbix
+1. Installez et activez Rsyslog
+
+```bash
+   sudo apt update
+   sudo apt install rsyslog
+```
+
+2. Configurer Rsyslog pour écouter les logs clients
+
+Éditez /etc/rsyslog.conf et ajoutez ces lignes :
+
+```bash
+module(load="imtcp")  # Charger le module TCP
+input(type="imtcp" port="514")
+```
+
+3. Créer un fichier pour enregistrer les logs entrants des clients
+Éditez `/etc/rsyslog.d/zabbix_logs.conf` :
+
+```bash
+*.* /var/log/zabbix_client_logs.log
+```
+
+4. Redémarrez Rsyslog
+ ```
+sudo systemctl restart rsyslog
+```
+
+5. Sur l'interface zabbix, créer un nouvel item
+
+- Allez dans Configuration → Hôtes → Sélectionnez l'hôte (client avec un agent).
+- Cliquez sur Items → Créer un Item.
+
+Exemple de paramètres :
+
+- Nom : Surveillance des logs application
+- Type : Zabbix agent (active)
+- Clé : log["/var/log/zabbix_client_logs.log"]
+- Type de log : Défaut ou texte brut.
+
+6. Créez un trigger
+
+Cliquez sur Triggers → Créer un Trigger.
+
+```{my_host:log["/var/log/zabbix_client_logs.log"].regexp("error|critical")} > 0```
+
+Cela déclenche une alerte dès qu'une erreur critique est détectée.
 
