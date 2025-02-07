@@ -96,6 +96,7 @@ Le serveur a les rôles :
 # GPO
 
 Nous allons maintenant créer un GPO appelé "Etudiants Policy" afin de donner certains droits aux utilisateurs du groupe "etudiants" que nous avons créé. Pour ce faire, nous allons dans l'onglet "Tools" puis dans l'option "Group Policy Management".
+
 ![386972557-98103140-39f6-4f56-af34-9bf34cccc395](https://github.com/user-attachments/assets/a7e8b878-61ed-471c-b253-22eecfb611d9)
 
 
