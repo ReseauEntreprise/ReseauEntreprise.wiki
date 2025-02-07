@@ -69,7 +69,7 @@ Chaque jour, une réunion inter-groupes est organisée avec les coordinateurs, l
 ## **Outils et Technologies Utilisés**
 - [**Charte de bonne conduite**](https://docs.google.com/document/d/1pbO4npxelp5-lZOSvZTgeB84xjyt6Zd53zagxWbcxv4/edit?usp=sharing)
 - **Documentation** : [GitHub Wiki](https://github.com/ReseauEntreprise/ReseauEntreprise/wiki/Home)
-- Gestionnaire de temps : [Clockify](https://app.clockify.me/dashboard)
+- **Gestionnaire de temps** : [Clockify](https://app.clockify.me/shared/67a5c9285ca81a0f40ff3022)
 - **Virtualisation** : Proxmox VE  
 - **Sécurité** : pfSense, OpenVPN
 - **Services** : Active Directory/LDAP, DNS, [SMTP/IMAP] optionnel , Nginx
