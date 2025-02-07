@@ -160,11 +160,7 @@ Nous avons créé deux OU :
 
 ## groupe EMPLOYEES
 
-Policies :
-
 ## groupe IT
-
-Policies :
 
 ## groupe Utilisateur
 
