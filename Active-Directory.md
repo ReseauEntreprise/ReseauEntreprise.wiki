@@ -162,7 +162,7 @@ Nous avons créé deux OU :
 
 Policies :
 
-* On demande une complexité minimum pour les mots de passe
+* On demande une complexité minimum pour les mots de passe des utilisateurs. Il doivent contenir au moins un caractère de chaque type : majuscules, minuscules, chiffres et caractère spéciaux. Ils doivent avoir au moins 7 caractères, ne pas contenir le nom d'utilisateur et ne pas faire parte des 24 mots de passes précédemment utilisés.
 
 * ON autorise les connexions RDP à distance avec "Allow users to connect remotely by using Remote Desktop Services"
 
