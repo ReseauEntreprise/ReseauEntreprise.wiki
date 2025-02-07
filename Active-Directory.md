@@ -194,6 +194,71 @@ Policies :
 
 ## Antivirus
 
+# Sécurité Active Directory avec Windows Defender
+
+## 📌 Activer Windows Defender sur le Contrôleur de Domaine (DC)
+
+### Vérifier si Defender est actif
+```powershell
+Get-Service -Name WinDefend
+```
+Si le statut est **Running**, Defender est actif. Sinon, active-le :
+```powershell
+Set-MpPreference -DisableRealtimeMonitoring $false
+Start-Service -Name WinDefend
+```
+
+## 🖥️ Activer Windows Defender sur les Clients du Domaine
+
+### Vérifier l'état de Defender sur un client
+```powershell
+Get-MpComputerStatus
+```
+Si **AMRunningMode** est **Normal**, Defender est actif. Sinon, active-le :
+```powershell
+Set-MpPreference -DisableRealtimeMonitoring $false
+Start-Service WinDefend
+```
+
+## 🛠️ Déployer Windows Defender via GPO
+
+1. **Ouvre** `gpmc.msc` sur le DC.
+2. Va dans :
+   ```
+   Configuration ordinateur > Stratégies > Modèles d'administration > Composants Windows > Windows Defender Antivirus
+   ```
+3. **Active** "Activer Windows Defender Antivirus".
+4. **Désactive** "Désactiver Windows Defender Antivirus".
+5. Applique immédiatement la stratégie avec :
+   ```cmd
+   gpupdate /force
+   ```
+
+## 🔍 Vérifier Defender sur tous les Clients du Domaine
+```powershell
+$clients = Get-ADComputer -Filter * | Select-Object -ExpandProperty Name
+foreach ($client in $clients) {
+    Invoke-Command -ComputerName $client -ScriptBlock { Get-MpComputerStatus } -Credential (Get-Credential)
+}
+```
+
+## 🔄 Déployer les mises à jour via WSUS
+1. **Installer WSUS** sur le serveur :
+   ```powershell
+   Install-WindowsFeature -Name UpdateServices -IncludeManagementTools
+   ```
+2. Configurer WSUS pour télécharger les mises à jour de Defender.
+3. Créer une **GPO** :
+   ```
+   Configuration ordinateur > Stratégies > Modèles d'administration > Composants Windows > Windows Defender Antivirus > Mises à jour
+   ```
+4. Active "Définir la source des mises à jour" et indique `http://<Adresse_WSUS>`.
+
+## ✅ Conclusion
+- Windows Defender protège les clients et le DC.
+- GPO + PowerShell permettent une gestion centralisée.
+- WSUS assure les mises à jour sur un réseau restreint.
+
 ![2025-02-07_09h47m49s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/b4d0e37c-ab3a-4332-8126-88dfd1bc9e1c)
 ![2025-02-07_09h48m08s_trusted - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/ba7376e9-5dc5-4d4b-a8a0-ad395d6cf0d8)
 ![2025-02-07_09h51m29s_internal - Proxmox Virtual Environment — Mozilla Firefox](https://github.com/user-attachments/assets/a1c4b512-dbe2-4c8d-a2d7-f7ebaecd7313)
