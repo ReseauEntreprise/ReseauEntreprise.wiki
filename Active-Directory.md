@@ -70,7 +70,7 @@ Le serveur a les rôles :
 
 # GPO
 
-Notre domaine est bephec.orb
+Notre domaine est bephec.org
 
 ## groupe EMPLOYEES
 
