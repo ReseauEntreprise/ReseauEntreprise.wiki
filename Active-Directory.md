@@ -42,13 +42,14 @@ pools :
 
 ### VLAN 10 :
 
-![image7](https://github.com/user-attachments/assets/5ba1d099-ad0a-463f-a114-5cb03528f4a4)
+![image8](https://github.com/user-attachments/assets/d5cc005f-7c48-462f-b39c-764318ca6cb0)
+
 
 IPs de 10.2.10.10 à 10.2.10.110
 
 Gateway : 10.2.10.254
 
-DNS : 1.1.1.1
+DNS : 8.8.8.8
 
 ### VLAN 20 :
 
@@ -56,7 +57,7 @@ IPs de 10.2.20.10 à 10.2.20.110
 
 Gateway : 10.2.20.254
 
-DNS : 1.1.1.1
+DNS : 8.8.8.8
 
 ## DNS
 
