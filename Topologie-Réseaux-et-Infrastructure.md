@@ -111,19 +111,47 @@ Ajoutez les lignes suivantes dans /etc/network/interfaces :
 
 ## Justification des choix et problématiques rencontrées
 
-Lors de la mise en place du réseau nous avons rencontrés plusieurs problèmes. Au début nous avons eu des problèmes Wireguard
+### 1. Problème avec WireGuard
+- WireGuard cessait de fonctionner de manière imprévisible, sans raison apparente.  
+- Un redémarrage systématique de **pfSense** était nécessaire pour rétablir la connexion.  
+- **Décision** : Passage à **OpenVPN** avec **4 tunnels** distincts selon les rôles, appliquant un **principe de moindre privilège**.
 
-Réunion 16h ospf problème versions avec Schalkwijk -> route statique
+### 2. Obsolescence des équipements Cisco IOS
+- Version dépréciée de **Cisco IOS**, ne prenant plus en charge les mises à jour récentes.  
+- Incompatibilité avec les protocoles modernes, rendant certaines fonctionnalités obsolètes.
 
-DHCP relay sur PFsense et ip default gateway
+### 3. Problèmes liés à SSH
+- Obligation d’utiliser des **algorithmes obsolètes et vulnérables**.  
+- Risques accrus liés au chiffrement faible et aux failles connues.  
+- Incompatibilité avec les standards actuels, rendant les connexions instables.
 
-Nat 2 
+### 4. Incompatibilité avec OSPF
+- Version d'OSPF trop ancienne, causant une incompatibilité avec les équipements récents.  
+- Impossible de le déployer correctement dans l'infrastructure.
 
-Nat FW 1
+### 5. Décision avec M. Schalkwijk
+- OSPF était une bonne initiative, mais la version obsolète empêchait son bon fonctionnement.  
+- **Décision** : Abandon d'OSPF au profit d'un **routage basé sur des routes statiques**, garantissant stabilité et compatibilité.
 
-port physique et logique proxmox trusted -> vmbr0 mgmt de proxmox de base physique par bonne pratique vmbr1 int WAN et vmbr2 LAN interface logique VLAN AWARE créer 
+---
 
-Hésitation à segmenter la DMZ en VLAN et le rendre accessible par risque de tt péter 
+## Configuration des interfaces 
+
+### 1. Proxmox - Infrastructure réseau
+- **vmbr0** : Interface **trusted**, dédiée à la gestion de Proxmox (**Management**).  
+- **vmbr1** : Interface **WAN**, connectée à l'extérieur.  
+- **vmbr2** : Interface **logique VLAN AWARE**, partagée entre Proxmox et le firewall trusted (**LAN**).  
+
+### 2. Backup
+- Un **switch dédié aux backups** est connecté à la dernière interface de chaque serveur.  
+- Permet un accès direct pour la sauvegarde et la restauration en cas de besoin.
+
+---
+
+## Pas mis en place mais prévu
+- **Segmentation de la DMZ en VLAN** :  
+  - Planifiée mais **non mise en œuvre**, car trop risqué ce **vendredi matin**, juste avant la finalisation et la présentation.  
+  - Crainte de **perturber l'accès des membres** et d'impacter la stabilité générale.  
 
 
 
