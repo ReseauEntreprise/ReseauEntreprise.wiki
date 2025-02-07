@@ -196,14 +196,14 @@ Policies :
 
 # Sécurité Active Directory avec Windows Defender
 
-## 📌 Activer Windows Defender sur le Contrôleur de Domaine (DC)
+## Activer Windows Defender sur le Contrôleur de Domaine (DC)
 
 ### Vérifier si Defender est actif
-```powershell
+```
 Get-Service -Name WinDefend
 ```
 Si le statut est **Running**, Defender est actif. Sinon, active-le :
-```powershell
+```
 Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service -Name WinDefend
 ```
@@ -211,11 +211,11 @@ Start-Service -Name WinDefend
 ## 🖥️ Activer Windows Defender sur les Clients du Domaine
 
 ### Vérifier l'état de Defender sur un client
-```powershell
+```
 Get-MpComputerStatus
 ```
 Si **AMRunningMode** est **Normal**, Defender est actif. Sinon, active-le :
-```powershell
+```
 Set-MpPreference -DisableRealtimeMonitoring $false
 Start-Service WinDefend
 ```
@@ -235,7 +235,7 @@ Start-Service WinDefend
    ```
 
 ## 🔍 Vérifier Defender sur tous les Clients du Domaine
-```powershell
+```
 $clients = Get-ADComputer -Filter * | Select-Object -ExpandProperty Name
 foreach ($client in $clients) {
     Invoke-Command -ComputerName $client -ScriptBlock { Get-MpComputerStatus } -Credential (Get-Credential)
@@ -244,7 +244,7 @@ foreach ($client in $clients) {
 
 ## 🔄 Déployer les mises à jour via WSUS
 1. **Installer WSUS** sur le serveur :
-   ```powershell
+   ```
    Install-WindowsFeature -Name UpdateServices -IncludeManagementTools
    ```
 2. Configurer WSUS pour télécharger les mises à jour de Defender.
