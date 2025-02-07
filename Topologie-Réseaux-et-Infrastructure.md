@@ -78,6 +78,37 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | PfSense | 193.190.65.86 ou 172.16.x.x (vpn) | Firewall principal |
 
 
+## Mesures de sécurité pour proxmox
+
+### 1. Sécurisation du protocole ARP
+Le protocole ARP est sensible aux attaques ARP Spoofing, où un attaquant peut falsifier les correspondances entre adresses IP et MAC pour intercepter ou rediriger le trafic. Pour sécuriser l’utilisation d’ARP voici les mesures recommandées :
+
+Entrées ARP statiques : Configurez des entrées ARP statiques pour les serveurs afin de garantir une correspondance correcte et immuable entre les adresses IP et MAC.
+
+ligne a mettre dans /etc/network/interfaces: ```post-up ip neighbor add <IP SERVER> lladdr <MAC ADDRESS SERVER> dev vmbr0```
+
+### 2. Spanning Tree Protocol (STP)
+
+Le Spanning Tree Protocol (STP) est désactivé par défaut afin d'éviter les boucles réseau, ce qui est une bonne pratique dans des environnements simples. Cependant, si des configurations réseau plus complexes sont mises en place, avec plusieurs bridges interconnectés, le risque de boucles pourrait augmenter. Dans ce cas :
+
+Réactivation de STP si nécessaire : Si le réseau évolue pour inclure plusieurs bridges, il est recommandé de réactiver STP pour prévenir les boucles réseau et garantir la stabilité de l’infrastructure.
+
+ligne a mettre dans /etc/network/interfaces: ```bridge-stp off```
+
+### 3. Gestion des VLANs et Isolation
+
+L'utilisation des VLANs pour segmenter le réseau renforce l'isolation et limite l'impact des attaques. Pour améliorer cette isolation :
+
+Règles de pare-feu : Appliquez des règles de pare-feu sur pfSense pour contrôler le trafic entre les VLANs et éviter les communications non autorisées.
+
+Configuration VLAN sur le bridge : Assurez-vous que le bridge est VLAN-aware pour gérer correctement les VLANs.
+
+Ajoutez les lignes suivantes dans /etc/network/interfaces :
+```
+    bridge-vlan-aware yes
+    bridge-vids 2-4094
+```
+
 ## Justification des choix et problématiques rencontrées
 
 Lors de la mise en place du réseau nous avons rencontrés plusieurs problèmes. Au début nous avons eu des problèmes Wireguard
