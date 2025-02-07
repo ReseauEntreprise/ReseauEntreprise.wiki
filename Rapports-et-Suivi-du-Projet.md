@@ -291,7 +291,8 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 
 ---
 
-# **Rapport du Matin – Jour 4 (06/02/2025)**## **Ordre du jour :**    
+# **Rapport du Matin – Jour 4 (06/02/2025)**## 
+**Ordre du jour :**    
 - Définition des tâches restantes.  
 - Planification des actions à réaliser aujourd'hui.  
 - Objectifs à atteindre d’ici cette après-midi.  
@@ -348,7 +349,7 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 - Présentation d’une **première version fonctionnelle du monitoring**.  
 
 ---
-# **Rapport de l'après midi – Jour 4 (06/02/2025)**
+# **Rapport du matin – Jour 5 (07/02/2025)**
 ## **Ordre du jour :**  
 - Mise en commun des avancées.  
 - Définition des tâches restantes.  
@@ -359,39 +360,23 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 ## **Synthèse des avancées et objectifs :**
 
 ### **Monitoring :**  
-- **État actuel :** Le serveur de monitoring est **fonctionnel**.  
-- **Objectif pour demain midi :** Avoir une **version présentable** en monitorant **au moins une machine**.  
-- **Documentation :** Mise à jour **à chaque avancement**.  
-- **Prochaine étape :** Poursuivre la recherche sur le **déploiement du service**.
+- **État actuel :** Le serveur de monitoring est **fonctionnel** et le monitoring est disponible pour une machine teste.   
+- **Documentation :** **Clôturée**.  
 
 ---
 
 ### **Web :**  
 - **État actuel :**  
-  - Tout fonctionne sous **HTTP**.  
-  - **Proxy** et **reverse proxy** sont opérationnels.  
-- **Objectif :** Passer l’ensemble en **HTTPS**.  
-  - Problème : Il manque les **ressources records** au niveau du **DNS**.  
-- **Planification :**  
-  - **Aucune intervention ce soir**.  
-  - Implémentation prévue **demain matin**.  
-  - Objectif idéal : Terminer pour **demain midi** (incertitude).  
-- **Documentation :** **Quasi complète**, pas de pression à ce niveau.
+  - Tout fonctionne sous **HTTPs**.  
+  - **Proxy** et **reverse proxy** sont opérationnels.    
+- **Documentation :** **Complète**.
 
 ---
 
 ### **Infrastructure :**  
-- **Avancées :** VPN totalement fonctionnel pour chaque équipe donnant les accès nécessaires aux bons déploiement de leurs services. Accès à internet sur toute l'infra et en VPN, Configuration du SL3 fonctionnel, il a été également implémenté dans l'infrastructure.
-- **Échéance :** À terminer pour **jeudi soir**.  
-- **Tâches restantes :**  
-  - Implémenter les **VLANs** pour la **zone interne**.  
-  - Créer un **DNS admin**.  
-  - Ajuster les **règles du pare-feu**.  
-  - Mettre en place un **bastion**.  
-  - Mettre à jour le **schéma d’infrastructure**.  
-  - **Ajouter un second SL3** à l’infrastructure (prévu pour demain matin).  
-- **Gestionnaire de mots de passe :** Optionnel, sera fait **en dernier si le temps le permet**.  
-- **Documentation :** Pas encore finalisée, mais **pas d’urgence** pour ce soir.
+- **Avancées :** VPN totalement fonctionnel pour chaque équipe donnant les accès nécessaires aux bons déploiement de leurs services. Accès à internet sur toute l'infra et en VPN, Configuration du SL3 fonctionnel, il a été également implémenté dans l'infrastructure. Suite à un problème de version d'OSPF, des routes statiques ont été mises en place  
+- **Gestionnaire de mots de passe :** Manque de temps.  
+- **Documentation :** à compléter d'**URGENCE**.
 
 ---
 
@@ -399,17 +384,7 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 - **Objectifs pour ce soir :**  
   - Finaliser la **liaison avec un serveur NTP externe**.  
   - Tester **DNS** et **DHCP**.  
-- **Objectifs pour jeudi soir :**  
-  - **File Server**.  
-  - **Antivirus**.  
-  - **GPO**.  
-  - **FSMO**.  
-- **Documentation :** **Quasi inexistante**, rédaction prévue **ce soir**.
-
----
-
-### **Sécurité :**  
-- **État actuel :** **Aucune documentation** disponible.  
+- **Documentation :** à compléter d'**URGENCE**.
 
 ---
 
@@ -427,30 +402,28 @@ Les avancées n'étaient pas suffisante pour admettre une évolution sur l'infra
 
 ---
 
-# **Rapport du Matin – Jour 5 (07/02/2025)**
-
 # **Tableau de Présence – Semaine du 03/02 au 07/02/2025**
 
 | **Nom de l'Étudiant**  | **Lundi AM** | **Lundi PM** | **Mardi AM** | **Mardi PM** | **Mercredi AM** | **Mercredi PM** | **Jeudi AM** | **Jeudi PM** | **Vendredi AM** | **Vendredi PM** | **Points Présence** |
 |------------------------|--------------|--------------|--------------|--------------|-----------------|-----------------|--------------|--------------|-----------------|-----------------|---------------------|
 | HUYBRECHTS Louis       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| VERVAEREN Lucien       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| BIERMEZ Nicolas        |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| ZHENG Weili            |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| NEUT Hugo              |      ✅     |       ✅     |      ✅      |      ✅     |        ⚠️       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| POLLART Julien         |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| YANDO Noël             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| NOPPE Hugo             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| DERRUINE Gaspard       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| DELIME Thibault        |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ❌       |     ❌      |      ❌      |                 |                 |                     |
-| JACOBS Alexis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     | 
-| ABRAHAM Louis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| LAROY Alex             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| ADAM Edouard           |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| DEVROIE Lilian         |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| WASIQ Yassa            |      ⚠️      |      ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| LANNOYE Aurélien       |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     |
-| MONÉ CANADELL Fabian   |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |                 |                     
+| VERVAEREN Lucien       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| BIERMEZ Nicolas        |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| ZHENG Weili            |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| NEUT Hugo              |      ✅     |       ✅     |      ✅      |      ✅     |        ⚠️       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| POLLART Julien         |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| YANDO Noël             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| NOPPE Hugo             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| DERRUINE Gaspard       |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     |
+| DELIME Thibault        |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ❌       |     ❌      |      ❌      |                 |       ❌        |                     |
+| JACOBS Alexis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |  
+| ABRAHAM Louis          |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |  
+| LAROY Alex             |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |  
+| ADAM Edouard           |      ✅     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        | 
+| DEVROIE Lilian         |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |  
+| WASIQ Yassa            |      ⚠️      |      ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |   
+| LANNOYE Aurélien       |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |  
+| MONÉ CANADELL Fabian   |      ⚠️     |       ✅     |      ✅      |      ✅     |        ✅       |       ✅       |     ✅      |      ✅      |                 |       ✅        |                     
 
 ---
 
