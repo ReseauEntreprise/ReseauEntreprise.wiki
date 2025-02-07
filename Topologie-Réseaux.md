@@ -75,5 +75,23 @@ Ce document décrit la topologie du réseau pour l'entreprise BEphec. Il fournit
 | PfSense | 193.190.65.86 ou 172.16.x.x (vpn) | Firewall principal |
 
 
+## Justification des choix et problématiques rencontrées
+
+Lors de la mise en place du réseau nous avons rencontrés plusieurs problèmes. Au début nous avons eu des problèmes Wireguard
+
+Réunion 16h ospf problème versions avec Schalkwijk -> route statique
+
+DHCP relay sur PFsense et ip default gateway
+
+Nat 2 
+
+Nat FW 1
+
+port physique et logique proxmox trusted -> vmbr0 mgmt de proxmox de base physique par bonne pratique vmbr1 int WAN et vmbr2 LAN interface logique VLAN AWARE créer 
+
+Hésitation à segmenter la DMZ en VLAN et le rendre accessible par risque de tt péter 
+
+
+
 ## Conclusion
 Cette topologie réseau est conçue pour offrir une connectivité fiable et sécurisée à Bephec. Elle est scalable et peut être étendue pour répondre aux besoins futurs.
