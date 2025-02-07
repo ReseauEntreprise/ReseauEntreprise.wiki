@@ -32,19 +32,7 @@ Avant de pouvoir accéder à notre infrastructure et installer Zabbix, nous devo
    - Saisir le **nom d'utilisateur** et le **mot de passe** fournis.
    - Une fois connecté, vérifier que l’adresse IP est bien attribuée au réseau VPN.
 ![image](https://github.com/user-attachments/assets/00e0020d-fa3f-4ee5-b561-e1b17b12bc90)
-## Installation de Debian
-### Installation de Debian
-Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
-1. **Télécharger Ubuntu**
-- [Téléchargement officiel de Ubuntu](https://ubuntu.com/download)  
 
-- Choisir une version stable adaptée (ex : Ubuntu 24.04 LTS)
-2. **Installer Ubuntu sur une VM**
-- Configuration basique : choisir les paquets essentiels
-- Mise à jour des paquets :
-     ```bash
-     sudo apt update && sudo apt upgrade -y
-     ```
 ## Connexion à Proxmox et création de la VM Ubuntu Server
 ### Connexion à Proxmox
 1. **Ouvrir un navigateur et entrer l'adresse IP de Proxmox** : `https://10.99.2.254`
@@ -55,26 +43,54 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
    - **Mot de passe**  
 ![image](https://github.com/user-attachments/assets/11b56373-82c6-44f3-bc52-120b18948d83)
 
-### Création d'une VM sous Proxmox
-1. **Importer Ubuntu Server 24.04 LTS** dans Proxmox.
-![Capture_decran_2025-02-05_144246](https://github.com/user-attachments/assets/a55f6d57-e3a3-4b9f-b3ef-63d3be1731a8)
-![Capture_decran_2025-02-05_144133](https://github.com/user-attachments/assets/95defdb0-d78a-4e49-8d50-62c3e6e842fe)
+### Création de l'image ISO Ubuntu Server
+Dans l'onglet stockage>local>Images ISO qui nous permet via une url ou un dossier de télécharger l'image du système d'exploitation que nous utiliserons pour créer nos VMs.
 
-2. **Créer une nouvelle VM** avec les paramètres suivants :
-   - **Port** : 121
+**Importer Ubuntu Server 24.04 LTS** dans Proxmox. Nous avons choisi de upload l'ISO car nous l'avions déjà téléchargé au préalable.
+Appuyer sur "**upload**" et ensuite "**select file**".
+![Capture_decran_2025-02-05_144133](https://github.com/user-attachments/assets/95defdb0-d78a-4e49-8d50-62c3e6e842fe)
+![Capture_decran_2025-02-05_144246](https://github.com/user-attachments/assets/a55f6d57-e3a3-4b9f-b3ef-63d3be1731a8)
+Attendez la fin du téléchargement, une fois que cela est fait, nous pouvons créer la VM à l'étape suivante.
+
+### Création d'une VM sur Proxmox
+
+Voilà les étapes pour créer une vm sur proxmox, il existe deux manière, soit en faisant un clic droit sur le noeud ou en cliquant en haut à droite sur "**create VM**".
+![Capture d'écran 2025-02-07 085403](https://github.com/user-attachments/assets/509eaace-cbd8-4051-b563-196f44c6f23f)
+
+1. **Créer une nouvelle VM** avec les paramètres suivants :
+   - **VM ID** : 121
+   - **Name** : Monitoring
+   
+
+![image](https://github.com/user-attachments/assets/370dc098-e6ee-4166-870b-5caddb72b9f0)
+
+2. On passe à l'onglet OS et on choisit l'image ISO Ubuntu Server que nous avons upload à l'étape précédente.
+
+![Capture_decran_2025-02-05_152635](https://github.com/user-attachments/assets/c369c4a4-346f-41eb-b8ae-1eb9e57852d8)
+
+3. Configurer le disque : 
    - **Taille du disque** : 50 Go
    - **Stockage** : HDD Thin Pool
    - **Mémoire RAM** : 4096 Mo (4 Go)
-   - **Bridge réseau** : `vmbr1`  
-![Capture_decran_2025-02-05_152635](https://github.com/user-attachments/assets/c369c4a4-346f-41eb-b8ae-1eb9e57852d8)  
+
 ![Capture_decran_2025-02-05_152836](https://github.com/user-attachments/assets/b20927dd-a0bc-4e98-8f36-3404c6da18ff)
 
+4. Configurer le network :
+   - **Bridge réseau** : vmbr1 
+
+![image](https://github.com/user-attachments/assets/89c70744-c360-4d5e-8603-44776af50483)
+
+Les autres onglets peuvent être ignorés et garder les valeurs par défaut, une fois que ces étapes ont été faites, on peut terminer la création. Voilà la VM est crée !
+
 ## Installation de Ubuntu Server 24.04 LTS
+Nous allons maintenant démarrer la VM Monitoring et procéder à la configuration du Ubuntu Server.
 ### Étapes de l’installation
 1. **Choisir la langue** et la **langue du clavier**.
+
 ![image](https://github.com/user-attachments/assets/1b556f74-cf9c-4b06-a2bd-daa58d34d0a7)
 
 2. **Sélectionner le type de serveur** : `Ubuntu Server` et cocher **"Search for third-party drivers"**.
+
 ![image](https://github.com/user-attachments/assets/ac880512-a9b5-4393-b325-22dc7270f7bd)
 
 3. **Configuration réseau** :
@@ -87,36 +103,39 @@ Avant d’installer Zabbix, nous devons préparer un serveur sous Debian.
 5. **Choisir le bon stockage** et valider.
 6. **Définir un nom de serveur, un nom d’utilisateur et un mot de passe**.
 
-![Capture_decran_2025-02-05_152836](https://github.com/user-attachments/assets/a5e8086a-2feb-4912-ad21-61e6271fa71e)
+7. **Appuyez sur "Skip for now"**, en effet, on ne veut pas upgrade.
 
-7. **Passer l’étape "Skip for now"**.
 ![image](https://github.com/user-attachments/assets/f7ed1d3e-2b53-413c-9808-7f72ad41b8d1)
 
 8. **Configuration SSH** :
    - Cocher **"Install SSH server"**.
    - Cocher **"Allow password authentication over SSH"**.
+
 ![image](https://github.com/user-attachments/assets/0ad2bbd0-09f3-45c3-ad62-d022d1dc5ccc)
 
-9. **Terminer l'installation et attendre le téléchargement et la configuration**.
+9. **Terminer l'installation et attendre la fin du téléchargement**.
+
 ### Connexion à Ubuntu Server
-1. **Ouvrir la console** et entrer les identifiants définis lors de l'installation.
+1. **Dans la console**, entrer les identifiants définis lors de l'installation.
 2. **Mettre à jour le système** :
    ```bash
    sudo apt update
    sudo apt upgrade -y
    ```
 ![image](https://github.com/user-attachments/assets/07b5eb0f-d067-405d-98e0-598bc051518f)
+
 ## Zabbix
-Nous avons choisi **Zabbix 7.2** sur **Ubuntu 24.04** avec les composants suivants :
+Nous procédons maintenant à l'installation de zabbix sur la machine Ubuntu Server. Pour réaliser cela, nous allons installer **Zabbix 7.2** sur **Ubuntu 24.04** et les composants suivants :
 - **Zabbix Server, Frontend et Agent**
 - **Base de données : MySQL**
 - **Serveur Web : Apache**
 
 ### Installation de MySQL
-1. **Ouvrir une console sur la VM Ubuntu**
+1. **Taper la commande suivante sur le console afin d'installer mysql.**
 2. **Se connecter à MySQL** :
    ```bash
-   mysql -u root -p
+   sudo apt update
+   sudo apt install mysql-server -y
    ```
 ### Installation d’Apache et PHP
 1. **Installer Apache** :
@@ -129,13 +148,13 @@ Nous avons choisi **Zabbix 7.2** sur **Ubuntu 24.04** avec les composants suivan
    ```
 ### Installer le référentiel Zabbix
 ```bash
-wget https://repo.zabbix.com/zabbix/7.2/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_7.2+ubuntu24.04_all.deb
-sudo dpkg -i zabbix-release_latest_7.2+ubuntu24.04_all.deb
-sudo apt update
+   wget https://repo.zabbix.com/zabbix/7.2/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_7.2+ubuntu24.04_all.deb
+   sudo dpkg -i zabbix-release_latest_7.2+ubuntu24.04_all.deb
+   sudo apt update
 ```
 ### Installer Zabbix Server, Frontend et Agent
 ```bash
-sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-agent -y
+   sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-agent -y
 ```
 ### Configurer la base de données MySQL pour Zabbix
 1. **Vérifier que MySQL est opérationnel**
@@ -171,7 +190,7 @@ sudo vi /etc/zabbix/zabbix_server.conf
 ```ini
 DBPassword=zabbix
 ```
-### Démarrer et activer Zabbix
+### Redémarrer et activer Zabbix
 ```bash
 sudo systemctl restart zabbix-server zabbix-agent apache2
 sudo systemctl enable zabbix-server zabbix-agent apache2
@@ -180,10 +199,13 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
 
 1. **Ouvrir un navigateur et entrer l’URL** :
    ```
-   http://ub24m/zabbix
+   http://host/zabbix
    ```
-   (Remplace `ub24m` par le hostname de la VM Ubuntu)  
-![image](https://github.com/user-attachments/assets/8de3198f-77e2-451b-b3b3-5e0f127ae4af)
+   (Remplacez `host` par le hostname de la VM Ubuntu. Cela fonctionne aussi si vous entrez localhost : http://localhost/zabbix) 
+
+![image](https://github.com/user-attachments/assets/d0f0caad-b88c-4e79-9fb2-29b4f7d95779)
+ 
+Une fois que nous sommes sur l'interface Zabbix, nous pouvons configurer les paramètres de Zabbix.
 
 2. **Configurer la connexion à la base de données** :
    - **Database type** : MySQL
@@ -197,12 +219,16 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
 
 3. **Continuer jusqu’à la fin de l’installation (Next → Finish)**
 ###  Se connecter à Zabbix
-1. **Ouvrir l’interface de connexion** : `http://ub24m/zabbix`
+1. **Ouvrir l’interface de connexion** : `http://Monitoring/zabbix`
 2. **Entrer les identifiants** :
    - **Username** : Admin
    - **Password** : zabbix
+
 ## Installation et configuration de Zabbix Agent
+Une fois que zabbix est installé et configuré, nous pouvons procéder à l'installation d'un agent zabbix sur une autre VM. Nous allons installer un agent Zabbix sur le proxmox "trusted". Pour cela nous devrons aller sur la console de la VM nommée "trusted".
+
 ### Installation de l'agent Zabbix
+Sur la console de la VM "trusted", taper les commandes suivantes.
 1. **Installer `zabbix-agent`** :
    ```bash
    sudo apt install zabbix-agent -y
@@ -216,7 +242,7 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
      ```ini
      Server=<adresse_ip_du_serveur_Zabbix>
      ServerActive=<adresse_ip_du_serveur_Zabbix>
-     Hostname=<nom_de_la_machine>
+     Hostname=<nom_unique_de_la_machine_agent>
 
    ```
 
@@ -224,7 +250,7 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
 ![NVIDIA_Overlay_KCwXuj8IG5](https://github.com/user-attachments/assets/4d26994e-544f-45ba-a63c-aadd8298889b)
 ![NVIDIA_Overlay_AYQZbPUjnq](https://github.com/user-attachments/assets/147aea86-8383-4485-bede-5b839896a296)
 
-   - Remplacez `<nom_de_la_machine>` par le nom de la machine cible.  
+   - Remplacez `<nom_de_la_machine_agent>` par le nom de la machine avec l'agent zabbix.  
 ![NVIDIA_Overlay_AYQZbPUjnq](https://github.com/user-attachments/assets/2b90d36c-10db-4d0c-8b0d-2062e158ec80)
 
 ### Démarrer et activer l'agent Zabbix
@@ -243,28 +269,44 @@ sudo systemctl enable zabbix-server zabbix-agent apache2
    ```
    Notez l'adresse IP de l'interface réseau utilisée pour la connexion.
 ## Ajout de l’agent dans l’interface Zabbix
-1. **Accéder à l’interface Zabbix** :
+Une fois que nous avons configuré l'agent zabbix sur la VM "trusted", nous devons retourner sur la VM "Monitoring" qui contient le serveur zabbix pour le connecter à l'agent qui se trouve sur la VM "trusted".
+1. **Accéder à l’interface Zabbix sur la VM Monitoring** :
    - Ouvrir un navigateur et entrer l’URL :
      ```
-     http://<ip_du_serveur_zabbix>/zabbix
+     http://Monitoring/zabbix
      ```
    - Se connecter avec :
      - **Username** : Admin
      - **Password** : zabbix
 
 2. **Ajouter un nouvel hôte (agent Zabbix)** :
-   - Aller dans `Configuration` → `Hosts` → `Create`.
-   - Remplir les champs suivants :
-     - **Hostname** : `<nom_de_l’agent>`
-     - **Groupes** : `Linux Servers`
-     - **Templates** : `Linux by Zabbix agent`  
+
+Pour accéder à la configuration d'un hôte, allez dans `Configuration` → `Hosts` → `Create`.
+
+Remplir les champs suivants :
+
+   - **Hostname** : `<nom_de_l’agent>`
+
+   - **Groupes** : `Linux Servers`
+
+   - **Templates** : `Linux by Zabbix agent`  
+
+Remplissez les champs suivants avec les valeurs données.
+
 ![chrome_lRt24DEOvm](https://github.com/user-attachments/assets/a4b54334-1f26-46b6-894b-aa0aae10283e)
+
+Dans le champ Groupes, sélectionner Linux Servers.
+
 ![chrome_RHVSSb0c6o](https://github.com/user-attachments/assets/9c69d7f7-5603-44f0-972e-d0768534d4b1)
+
+Dans le champ templates, selectionnez Linux by Zabbix agent
+
 ![chrome_h1GU9BEXKb](https://github.com/user-attachments/assets/2d033b53-8785-4fb9-8592-f2b72e13663a)
 
    - Ajouter une **interface agent**.(appuyer sur le add en dessous de interfaces)
    - **Adresse IP** : `<adresse_IP_de_l’agent>` (vue avec `ip a`).
    - **Port** : `10050` (par défaut pour Zabbix Agent).
+
 ![chrome_2JOo1ZNsdI](https://github.com/user-attachments/assets/f7dbcbaa-f341-49f8-94c7-70607adbdc4f)
 
    - Valider avec `Add`.
